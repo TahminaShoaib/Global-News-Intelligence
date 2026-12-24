@@ -1,0 +1,60 @@
+{
+  "run": "bench_c13e993429",
+  "trigger_seconds": 3,
+  "rates": [
+    {
+      "target": 100,
+      "producer": 100.0,
+      "elapsed": 23.562999999994645,
+      "throughput": 84.87883546239675,
+      "max_pending": 1126,
+      "cpu_mean": 98.21538461538461,
+      "peak_mib": 562.734375,
+      "batch_ms": [
+        8363,
+        3028,
+        1533,
+        1343,
+        912,
+        1672,
+        555
+      ],
+      "verified": 2000
+    },
+    {
+      "target": 500,
+      "producer": 494.1932295538071,
+      "elapsed": 7.3439999999827705,
+      "throughput": 272.33115468473477,
+      "max_pending": 2000,
+      "cpu_mean": 87.58125,
+      "peak_mib": 519.2421875,
+      "batch_ms": [
+        2157,
+        1283
+      ],
+      "verified": 2000
+    },
+    {
+      "target": 1000,
+      "producer": 1000.0,
+      "elapsed": 5.89100000000326,
+      "throughput": 339.5009336273796,
+      "max_pending": 2000,
+      "cpu_mean": 72.09230769230768,
+      "peak_mib": 590.3671875,
+      "batch_ms": [
+        2900
+      ],
+      "verified": 2000
+    }
+  ],
+  "restart": {
+    "received": 2052,
+    "silver": 2001,
+    "duplicates": 50,
+    "late": 1,
+    "quarantine": 1
+  },
+  "query_id": "2b7918b5-ec12-449e-b931-3879fc69f188"
+}

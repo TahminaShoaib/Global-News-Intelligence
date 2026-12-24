@@ -1,0 +1,4550 @@
+[
+  {
+    "interval_utc": "20261209000000",
+    "md5": "a76353d4eda91813ac47dbb25e62ce7d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209000000.export.CSV.zip",
+    "compressed_bytes": 147524
+  },
+  {
+    "interval_utc": "20261209001500",
+    "md5": "34ae21fee3a3025e0750f1ae2a55b6f5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209001500.export.CSV.zip",
+    "compressed_bytes": 85616
+  },
+  {
+    "interval_utc": "20261209003000",
+    "md5": "b8806ea6e95972ff49d56604797021a7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209003000.export.CSV.zip",
+    "compressed_bytes": 91581
+  },
+  {
+    "interval_utc": "20261209004500",
+    "md5": "f37ff4fe19333e119b22c28800b174f5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209004500.export.CSV.zip",
+    "compressed_bytes": 105201
+  },
+  {
+    "interval_utc": "20261209010000",
+    "md5": "a862d750bb0a462b3fc75db0a4f453c7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209010000.export.CSV.zip",
+    "compressed_bytes": 80485
+  },
+  {
+    "interval_utc": "20261209011500",
+    "md5": "e64d92626f714c357bd70b357ce87eb7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209011500.export.CSV.zip",
+    "compressed_bytes": 92677
+  },
+  {
+    "interval_utc": "20261209013000",
+    "md5": "d966c6c9cce6f6eff18a99570ec16206",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209013000.export.CSV.zip",
+    "compressed_bytes": 76292
+  },
+  {
+    "interval_utc": "20261209014500",
+    "md5": "6094cc55b96f48374453d9db66742ab7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209014500.export.CSV.zip",
+    "compressed_bytes": 102901
+  },
+  {
+    "interval_utc": "20261209020000",
+    "md5": "a6c08fb6adbd329704d26fbbc2ddc520",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209020000.export.CSV.zip",
+    "compressed_bytes": 79415
+  },
+  {
+    "interval_utc": "20261209021500",
+    "md5": "0c4dcf745d64f251bd5b5dfbd2035590",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209021500.export.CSV.zip",
+    "compressed_bytes": 71855
+  },
+  {
+    "interval_utc": "20261209023000",
+    "md5": "f8adefe62da02eedcf8dfe142caf1035",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209023000.export.CSV.zip",
+    "compressed_bytes": 57261
+  },
+  {
+    "interval_utc": "20261209024500",
+    "md5": "f132852e3d5d349aea7f2030e481d79a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209024500.export.CSV.zip",
+    "compressed_bytes": 52943
+  },
+  {
+    "interval_utc": "20261209030000",
+    "md5": "b51e774ddfd182674a1a2227b60ece39",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209030000.export.CSV.zip",
+    "compressed_bytes": 67886
+  },
+  {
+    "interval_utc": "20261209031500",
+    "md5": "f7264cff42216442a4599e8122e92a1f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209031500.export.CSV.zip",
+    "compressed_bytes": 61006
+  },
+  {
+    "interval_utc": "20261209033000",
+    "md5": "afde7bb43e135315c32bc303dee13a92",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209033000.export.CSV.zip",
+    "compressed_bytes": 66559
+  },
+  {
+    "interval_utc": "20261209034500",
+    "md5": "74f7fde7f0b8500af4851ed7c7c600f4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209034500.export.CSV.zip",
+    "compressed_bytes": 49071
+  },
+  {
+    "interval_utc": "20261209040000",
+    "md5": "cbae5438cabffeaff1b3eca3ca011cd7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209040000.export.CSV.zip",
+    "compressed_bytes": 66199
+  },
+  {
+    "interval_utc": "20261209041500",
+    "md5": "12cbc4d669e3b71ae6180c8f9a3c6b91",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209041500.export.CSV.zip",
+    "compressed_bytes": 83343
+  },
+  {
+    "interval_utc": "20261209043000",
+    "md5": "412a4216a906d4cd070fda57a4b11fb9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209043000.export.CSV.zip",
+    "compressed_bytes": 65858
+  },
+  {
+    "interval_utc": "20261209044500",
+    "md5": "4291bdc4f0c92078eb57ce5d31e4afc9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209044500.export.CSV.zip",
+    "compressed_bytes": 50427
+  },
+  {
+    "interval_utc": "20261209050000",
+    "md5": "bbf183f900a855f31edb304c5fba13e8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209050000.export.CSV.zip",
+    "compressed_bytes": 59853
+  },
+  {
+    "interval_utc": "20261209051500",
+    "md5": "353582853ba0a3c3bbcbf6d874cb5d23",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209051500.export.CSV.zip",
+    "compressed_bytes": 52440
+  },
+  {
+    "interval_utc": "20261209053000",
+    "md5": "ae4defc038ad1690f8c729b32b6bccb0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209053000.export.CSV.zip",
+    "compressed_bytes": 63395
+  },
+  {
+    "interval_utc": "20261209054500",
+    "md5": "030bcf83bb23e850fd91f2323bd77447",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209054500.export.CSV.zip",
+    "compressed_bytes": 62883
+  },
+  {
+    "interval_utc": "20261209060000",
+    "md5": "20c85cfa3c0006bc9f36d489ecac44fb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209060000.export.CSV.zip",
+    "compressed_bytes": 45643
+  },
+  {
+    "interval_utc": "20261209061500",
+    "md5": "d572b931a33842af4c250528d41faab0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209061500.export.CSV.zip",
+    "compressed_bytes": 49415
+  },
+  {
+    "interval_utc": "20261209063000",
+    "md5": "66629b49448dd242b7ecb57ce98eaba1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209063000.export.CSV.zip",
+    "compressed_bytes": 74044
+  },
+  {
+    "interval_utc": "20261209064500",
+    "md5": "98a3752508b95c73e412cb68433dfb02",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209064500.export.CSV.zip",
+    "compressed_bytes": 52257
+  },
+  {
+    "interval_utc": "20261209070000",
+    "md5": "1fd04f63b6a4e9d68757966dc456f8bb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209070000.export.CSV.zip",
+    "compressed_bytes": 70641
+  },
+  {
+    "interval_utc": "20261209071500",
+    "md5": "ccbbfba4a043b731d8fef35933730fa2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209071500.export.CSV.zip",
+    "compressed_bytes": 53906
+  },
+  {
+    "interval_utc": "20261209073000",
+    "md5": "ca3ece14b6525a8b3ef921269abef80b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209073000.export.CSV.zip",
+    "compressed_bytes": 65868
+  },
+  {
+    "interval_utc": "20261209074500",
+    "md5": "d9e89a1b8c1c46a980407649f6deab91",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209074500.export.CSV.zip",
+    "compressed_bytes": 56778
+  },
+  {
+    "interval_utc": "20261209080000",
+    "md5": "58a4faf1bacb28ee186e1a4de3eb2038",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209080000.export.CSV.zip",
+    "compressed_bytes": 71295
+  },
+  {
+    "interval_utc": "20261209081500",
+    "md5": "35c62f43a8c0f3e59f189be908ff6c07",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209081500.export.CSV.zip",
+    "compressed_bytes": 76072
+  },
+  {
+    "interval_utc": "20261209083000",
+    "md5": "55d56b4c53d4cd8763a06dff3455c32c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209083000.export.CSV.zip",
+    "compressed_bytes": 66460
+  },
+  {
+    "interval_utc": "20261209084500",
+    "md5": "9c882de80f784615c70cebf1c6ce6ba9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209084500.export.CSV.zip",
+    "compressed_bytes": 47945
+  },
+  {
+    "interval_utc": "20261209090000",
+    "md5": "db401429b77ed28de888ca8ba4a22bee",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209090000.export.CSV.zip",
+    "compressed_bytes": 75827
+  },
+  {
+    "interval_utc": "20261209091500",
+    "md5": "23aa351e84ff4791e21749aa523eeec1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209091500.export.CSV.zip",
+    "compressed_bytes": 51710
+  },
+  {
+    "interval_utc": "20261209093000",
+    "md5": "0f767dedcf1e7d0216faeb0459174693",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209093000.export.CSV.zip",
+    "compressed_bytes": 59446
+  },
+  {
+    "interval_utc": "20261209094500",
+    "md5": "a02a2e18dfeca72cee9df35844bc30e6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209094500.export.CSV.zip",
+    "compressed_bytes": 62674
+  },
+  {
+    "interval_utc": "20261209100000",
+    "md5": "78d52034bd90970e214fec57241d2cd4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209100000.export.CSV.zip",
+    "compressed_bytes": 75510
+  },
+  {
+    "interval_utc": "20261209101500",
+    "md5": "bfba00b57155b4174da4c64d51e50ade",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209101500.export.CSV.zip",
+    "compressed_bytes": 73755
+  },
+  {
+    "interval_utc": "20261209103000",
+    "md5": "5ccf1669c7f837bbf19c0ee21a8fa222",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209103000.export.CSV.zip",
+    "compressed_bytes": 72375
+  },
+  {
+    "interval_utc": "20261209104500",
+    "md5": "5f27c0b47c6aa8efb5f47c11123fc6e7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209104500.export.CSV.zip",
+    "compressed_bytes": 59315
+  },
+  {
+    "interval_utc": "20261209110000",
+    "md5": "3b57be0c842c8f241dede656ef97531b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209110000.export.CSV.zip",
+    "compressed_bytes": 78417
+  },
+  {
+    "interval_utc": "20261209111500",
+    "md5": "8ffab15b3ce284264ee3744a2becf5e4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209111500.export.CSV.zip",
+    "compressed_bytes": 70531
+  },
+  {
+    "interval_utc": "20261209113000",
+    "md5": "bc4e1dfbdd797cb922b27c0e7bd1a6f6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209113000.export.CSV.zip",
+    "compressed_bytes": 83447
+  },
+  {
+    "interval_utc": "20261209114500",
+    "md5": "8255705d83ea78b6de98243fe2c62c6f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209114500.export.CSV.zip",
+    "compressed_bytes": 74153
+  },
+  {
+    "interval_utc": "20261209120000",
+    "md5": "4201f927e78d850da6d851ecacbe97e7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209120000.export.CSV.zip",
+    "compressed_bytes": 100073
+  },
+  {
+    "interval_utc": "20261209121500",
+    "md5": "9d230d5b1b33f5b4fd267e81512c69cc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209121500.export.CSV.zip",
+    "compressed_bytes": 89113
+  },
+  {
+    "interval_utc": "20261209123000",
+    "md5": "551223d94addf1e18db558de24a2a896",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209123000.export.CSV.zip",
+    "compressed_bytes": 95366
+  },
+  {
+    "interval_utc": "20261209124500",
+    "md5": "7a999a008658fc2fead9d469bd9a0056",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209124500.export.CSV.zip",
+    "compressed_bytes": 76393
+  },
+  {
+    "interval_utc": "20261209130000",
+    "md5": "c3eefb156d9b0a3dfaecf3501e233274",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209130000.export.CSV.zip",
+    "compressed_bytes": 73638
+  },
+  {
+    "interval_utc": "20261209131500",
+    "md5": "155eb1c7ed96c2604626f10ca607c4af",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209131500.export.CSV.zip",
+    "compressed_bytes": 67905
+  },
+  {
+    "interval_utc": "20261209133000",
+    "md5": "c3863c7ca4bd1492b851eecf71a5a7b5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209133000.export.CSV.zip",
+    "compressed_bytes": 81363
+  },
+  {
+    "interval_utc": "20261209134500",
+    "md5": "c0d2c100fd2d9a0efddebb726ff0d653",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209134500.export.CSV.zip",
+    "compressed_bytes": 85295
+  },
+  {
+    "interval_utc": "20261209140000",
+    "md5": "2df99e9512697ce6b5a49b94aed24e76",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209140000.export.CSV.zip",
+    "compressed_bytes": 92752
+  },
+  {
+    "interval_utc": "20261209141500",
+    "md5": "bc88194d683bd863d34d7de0244daddf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209141500.export.CSV.zip",
+    "compressed_bytes": 65896
+  },
+  {
+    "interval_utc": "20261209143000",
+    "md5": "2354313a58f9680d5e2852c0b6e32d9f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209143000.export.CSV.zip",
+    "compressed_bytes": 90753
+  },
+  {
+    "interval_utc": "20261209144500",
+    "md5": "a5b7fb6d74dcd64b7b2a27b2be8e9fce",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209144500.export.CSV.zip",
+    "compressed_bytes": 77093
+  },
+  {
+    "interval_utc": "20261209150000",
+    "md5": "06d6725456762a3e797758f407cd0ac6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209150000.export.CSV.zip",
+    "compressed_bytes": 90883
+  },
+  {
+    "interval_utc": "20261209151500",
+    "md5": "c5de4d08ece4832a58b224a09cd131c0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209151500.export.CSV.zip",
+    "compressed_bytes": 84111
+  },
+  {
+    "interval_utc": "20261209153000",
+    "md5": "ece2bd56c5486d5f50cdef5433f9fd30",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209153000.export.CSV.zip",
+    "compressed_bytes": 82683
+  },
+  {
+    "interval_utc": "20261209154500",
+    "md5": "b79d4872b33632aaf17cd0cbcef0bdb8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209154500.export.CSV.zip",
+    "compressed_bytes": 86180
+  },
+  {
+    "interval_utc": "20261209160000",
+    "md5": "4ab77203e2ec986e5af96814e9c98fa9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209160000.export.CSV.zip",
+    "compressed_bytes": 87460
+  },
+  {
+    "interval_utc": "20261209161500",
+    "md5": "cef4ea20010e337cdb95d190731f89a4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209161500.export.CSV.zip",
+    "compressed_bytes": 97507
+  },
+  {
+    "interval_utc": "20261209163000",
+    "md5": "5523715ce79551d7c70e31ac06b5c619",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209163000.export.CSV.zip",
+    "compressed_bytes": 106506
+  },
+  {
+    "interval_utc": "20261209164500",
+    "md5": "66c9d71e452c03432f042b6d40d26fa2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209164500.export.CSV.zip",
+    "compressed_bytes": 98062
+  },
+  {
+    "interval_utc": "20261209170000",
+    "md5": "6dd64cf89bb49e4d9bf7caf4ab9c9487",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209170000.export.CSV.zip",
+    "compressed_bytes": 113027
+  },
+  {
+    "interval_utc": "20261209171500",
+    "md5": "9d6e23213aa3cbea14169706571d84ce",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209171500.export.CSV.zip",
+    "compressed_bytes": 72302
+  },
+  {
+    "interval_utc": "20261209173000",
+    "md5": "d2188dedfd5a23f5007fcff8dc085506",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209173000.export.CSV.zip",
+    "compressed_bytes": 124461
+  },
+  {
+    "interval_utc": "20261209174500",
+    "md5": "fb15e1c985a5ca7994625920e6154384",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209174500.export.CSV.zip",
+    "compressed_bytes": 107017
+  },
+  {
+    "interval_utc": "20261209180000",
+    "md5": "7fcacdec957b1718603d004834fafdc0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209180000.export.CSV.zip",
+    "compressed_bytes": 82814
+  },
+  {
+    "interval_utc": "20261209181500",
+    "md5": "2d677a504fa2e677cde97e40fb668d6b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209181500.export.CSV.zip",
+    "compressed_bytes": 87464
+  },
+  {
+    "interval_utc": "20261209183000",
+    "md5": "adff2df88a58046176c9fcb374bd3f3d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209183000.export.CSV.zip",
+    "compressed_bytes": 66759
+  },
+  {
+    "interval_utc": "20261209184500",
+    "md5": "e5454de3d5739e1d446cf697c3ed08ab",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209184500.export.CSV.zip",
+    "compressed_bytes": 95437
+  },
+  {
+    "interval_utc": "20261209190000",
+    "md5": "67e340abe95564623621bd238001f3a0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209190000.export.CSV.zip",
+    "compressed_bytes": 100239
+  },
+  {
+    "interval_utc": "20261209191500",
+    "md5": "2fc664eeae5ce394a557da62a137577d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209191500.export.CSV.zip",
+    "compressed_bytes": 63525
+  },
+  {
+    "interval_utc": "20261209193000",
+    "md5": "d065002330c0329432cbc97c606c0fd1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209193000.export.CSV.zip",
+    "compressed_bytes": 96968
+  },
+  {
+    "interval_utc": "20261209194500",
+    "md5": "09839ae14b547e77255127d5310b05fe",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209194500.export.CSV.zip",
+    "compressed_bytes": 112003
+  },
+  {
+    "interval_utc": "20261209200000",
+    "md5": "cbb91069a58950d44238065f433316df",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209200000.export.CSV.zip",
+    "compressed_bytes": 78175
+  },
+  {
+    "interval_utc": "20261209201500",
+    "md5": "934c5daca597874736c9fb180ac49804",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209201500.export.CSV.zip",
+    "compressed_bytes": 111233
+  },
+  {
+    "interval_utc": "20261209203000",
+    "md5": "b565bc5defd23a63c6907520136a0f8c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209203000.export.CSV.zip",
+    "compressed_bytes": 85621
+  },
+  {
+    "interval_utc": "20261209204500",
+    "md5": "43252ab99dc7bfa37df67120035edd46",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209204500.export.CSV.zip",
+    "compressed_bytes": 65192
+  },
+  {
+    "interval_utc": "20261209210000",
+    "md5": "9c892a7b4590f7b8cdcc5a9fb0322568",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209210000.export.CSV.zip",
+    "compressed_bytes": 69110
+  },
+  {
+    "interval_utc": "20261209211500",
+    "md5": "1d8551324776cec2855d19572622396e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209211500.export.CSV.zip",
+    "compressed_bytes": 78572
+  },
+  {
+    "interval_utc": "20261209213000",
+    "md5": "27ec7fd38eb65f238fea85a36032989b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209213000.export.CSV.zip",
+    "compressed_bytes": 89693
+  },
+  {
+    "interval_utc": "20261209214500",
+    "md5": "e17b4b85f67422239e75a8864e665e24",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209214500.export.CSV.zip",
+    "compressed_bytes": 60456
+  },
+  {
+    "interval_utc": "20261209220000",
+    "md5": "71ebc0c03661a6bf55997154770fd956",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209220000.export.CSV.zip",
+    "compressed_bytes": 84318
+  },
+  {
+    "interval_utc": "20261209221500",
+    "md5": "761e1fde0e92e674d3c545d8f7cc41c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209221500.export.CSV.zip",
+    "compressed_bytes": 49707
+  },
+  {
+    "interval_utc": "20261209223000",
+    "md5": "3330fb9bfb90859d3dd3e05704f2b6d9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209223000.export.CSV.zip",
+    "compressed_bytes": 63679
+  },
+  {
+    "interval_utc": "20261209224500",
+    "md5": "062eb2c333327c90087b3e3d57429a37",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209224500.export.CSV.zip",
+    "compressed_bytes": 70466
+  },
+  {
+    "interval_utc": "20261209230000",
+    "md5": "cc0009ebd68b40c5cfd7d199dc01ddd4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209230000.export.CSV.zip",
+    "compressed_bytes": 69621
+  },
+  {
+    "interval_utc": "20261209231500",
+    "md5": "f36bef1f76bc391fe2f1531e34f638bf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209231500.export.CSV.zip",
+    "compressed_bytes": 62132
+  },
+  {
+    "interval_utc": "20261209233000",
+    "md5": "38b4ac933420a485890c5a4e31ccc93c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209233000.export.CSV.zip",
+    "compressed_bytes": 58955
+  },
+  {
+    "interval_utc": "20261209234500",
+    "md5": "f5b58ef049403eeaa247a2618a396960",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261209234500.export.CSV.zip",
+    "compressed_bytes": 79120
+  },
+  {
+    "interval_utc": "20261210000000",
+    "md5": "53fa91366ed6b94b1e8c6cfe97f46db2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210000000.export.CSV.zip",
+    "compressed_bytes": 120517
+  },
+  {
+    "interval_utc": "20261210001500",
+    "md5": "e013e7bb224d1c49fe88b9a13bf3d348",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210001500.export.CSV.zip",
+    "compressed_bytes": 103029
+  },
+  {
+    "interval_utc": "20261210003000",
+    "md5": "47764c76bc5045cd868c58154329a6c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210003000.export.CSV.zip",
+    "compressed_bytes": 97374
+  },
+  {
+    "interval_utc": "20261210004500",
+    "md5": "246cbba0558dc171a5d634f86da4f74e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210004500.export.CSV.zip",
+    "compressed_bytes": 101536
+  },
+  {
+    "interval_utc": "20261210010000",
+    "md5": "b560d0e2ed96fb2860a347702b02223a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210010000.export.CSV.zip",
+    "compressed_bytes": 70727
+  },
+  {
+    "interval_utc": "20261210011500",
+    "md5": "7fe103ff3746fa73d6a5e02f58e83f02",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210011500.export.CSV.zip",
+    "compressed_bytes": 87906
+  },
+  {
+    "interval_utc": "20261210013000",
+    "md5": "59368782c3ff2fe068c175e809ad7196",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210013000.export.CSV.zip",
+    "compressed_bytes": 86909
+  },
+  {
+    "interval_utc": "20261210014500",
+    "md5": "9076451a06291272272662688e372e6c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210014500.export.CSV.zip",
+    "compressed_bytes": 69351
+  },
+  {
+    "interval_utc": "20261210020000",
+    "md5": "6178b78ee57c6f71a946686d5e18d8b4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210020000.export.CSV.zip",
+    "compressed_bytes": 85882
+  },
+  {
+    "interval_utc": "20261210021500",
+    "md5": "36c8c14e7bb347070871d2be2df3689e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210021500.export.CSV.zip",
+    "compressed_bytes": 59741
+  },
+  {
+    "interval_utc": "20261210023000",
+    "md5": "93f210f4ae723d32b0dc241f51717592",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210023000.export.CSV.zip",
+    "compressed_bytes": 56116
+  },
+  {
+    "interval_utc": "20261210024500",
+    "md5": "26e79ca8ae42e191749141f8d6786115",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210024500.export.CSV.zip",
+    "compressed_bytes": 63853
+  },
+  {
+    "interval_utc": "20261210030000",
+    "md5": "a954bf762f6e4220e35936e9ed09aed5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210030000.export.CSV.zip",
+    "compressed_bytes": 82957
+  },
+  {
+    "interval_utc": "20261210031500",
+    "md5": "a202b26dd3244bfa84f673ae191de15e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210031500.export.CSV.zip",
+    "compressed_bytes": 73272
+  },
+  {
+    "interval_utc": "20261210033000",
+    "md5": "1a3547419cd674dbcde2299e51cfdcc1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210033000.export.CSV.zip",
+    "compressed_bytes": 52730
+  },
+  {
+    "interval_utc": "20261210034500",
+    "md5": "a37f799087d0c72af552304f3d2ce1e0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210034500.export.CSV.zip",
+    "compressed_bytes": 68487
+  },
+  {
+    "interval_utc": "20261210040000",
+    "md5": "9ce256475594cf60822f97d9cf370ef1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210040000.export.CSV.zip",
+    "compressed_bytes": 67868
+  },
+  {
+    "interval_utc": "20261210041500",
+    "md5": "6bce04d11efc35b19605c93e9a4c3b8d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210041500.export.CSV.zip",
+    "compressed_bytes": 80952
+  },
+  {
+    "interval_utc": "20261210043000",
+    "md5": "4e24f55fd8ae0c8cd33249e5ca296550",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210043000.export.CSV.zip",
+    "compressed_bytes": 43129
+  },
+  {
+    "interval_utc": "20261210044500",
+    "md5": "5408bc758eaaf4b7d92f00da4de3987f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210044500.export.CSV.zip",
+    "compressed_bytes": 60905
+  },
+  {
+    "interval_utc": "20261210050000",
+    "md5": "95ef1dafeec90db52d97b955392a572f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210050000.export.CSV.zip",
+    "compressed_bytes": 41966
+  },
+  {
+    "interval_utc": "20261210051500",
+    "md5": "aeadd67090bfbb0bf659f98dd4eab9c7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210051500.export.CSV.zip",
+    "compressed_bytes": 46465
+  },
+  {
+    "interval_utc": "20261210053000",
+    "md5": "488f8949874d2bcb167a5beaee19fe44",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210053000.export.CSV.zip",
+    "compressed_bytes": 68490
+  },
+  {
+    "interval_utc": "20261210054500",
+    "md5": "4d004eb7f89605377e69d002e2af8988",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210054500.export.CSV.zip",
+    "compressed_bytes": 72823
+  },
+  {
+    "interval_utc": "20261210060000",
+    "md5": "12b9372bbe2f8b59ecf6f62be1dafebf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210060000.export.CSV.zip",
+    "compressed_bytes": 56150
+  },
+  {
+    "interval_utc": "20261210061500",
+    "md5": "bde2814f6e3af41693f576d899be88c2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210061500.export.CSV.zip",
+    "compressed_bytes": 77271
+  },
+  {
+    "interval_utc": "20261210063000",
+    "md5": "5f5dc05a674853b1e89c3326057da80f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210063000.export.CSV.zip",
+    "compressed_bytes": 73415
+  },
+  {
+    "interval_utc": "20261210064500",
+    "md5": "85cec046fa5161630a8d4542f3df3710",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210064500.export.CSV.zip",
+    "compressed_bytes": 71259
+  },
+  {
+    "interval_utc": "20261210070000",
+    "md5": "8b0533154a2501f9477e4b5b344dc6c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210070000.export.CSV.zip",
+    "compressed_bytes": 49375
+  },
+  {
+    "interval_utc": "20261210071500",
+    "md5": "2662526e9edc41be0a1c60410f012b9a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210071500.export.CSV.zip",
+    "compressed_bytes": 50693
+  },
+  {
+    "interval_utc": "20261210073000",
+    "md5": "2d0b1b3df1db22863cda2730bec53dc6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210073000.export.CSV.zip",
+    "compressed_bytes": 58911
+  },
+  {
+    "interval_utc": "20261210074500",
+    "md5": "9abdc414d04a2c95491bfaf1ac42bfa6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210074500.export.CSV.zip",
+    "compressed_bytes": 77052
+  },
+  {
+    "interval_utc": "20261210080000",
+    "md5": "487aa76d8a89134f2660d2fea450259b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210080000.export.CSV.zip",
+    "compressed_bytes": 96082
+  },
+  {
+    "interval_utc": "20261210081500",
+    "md5": "0868079419f15b2fd50d101e7b10f0f3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210081500.export.CSV.zip",
+    "compressed_bytes": 66058
+  },
+  {
+    "interval_utc": "20261210083000",
+    "md5": "0a49a981b8cd436e6eccaef7fcf70faa",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210083000.export.CSV.zip",
+    "compressed_bytes": 76518
+  },
+  {
+    "interval_utc": "20261210084500",
+    "md5": "4b0f57f5a532287c6aa792f3e4e14f90",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210084500.export.CSV.zip",
+    "compressed_bytes": 63950
+  },
+  {
+    "interval_utc": "20261210090000",
+    "md5": "6a28d14efad2893a8e84b8a7e61edc27",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210090000.export.CSV.zip",
+    "compressed_bytes": 60347
+  },
+  {
+    "interval_utc": "20261210091500",
+    "md5": "a30fbfb05d25195a7c439ac25ef6dd0d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210091500.export.CSV.zip",
+    "compressed_bytes": 72302
+  },
+  {
+    "interval_utc": "20261210093000",
+    "md5": "515cee2e62cc5daea70ee0fc16e19ad3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210093000.export.CSV.zip",
+    "compressed_bytes": 62730
+  },
+  {
+    "interval_utc": "20261210094500",
+    "md5": "9e922783a67bdf4c691b8bda88251364",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210094500.export.CSV.zip",
+    "compressed_bytes": 73797
+  },
+  {
+    "interval_utc": "20261210100000",
+    "md5": "274744efe0f2350946c0b1718d39ed71",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210100000.export.CSV.zip",
+    "compressed_bytes": 55327
+  },
+  {
+    "interval_utc": "20261210101500",
+    "md5": "03fb0d3dda6cacf9d71e3457014debfb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210101500.export.CSV.zip",
+    "compressed_bytes": 75859
+  },
+  {
+    "interval_utc": "20261210103000",
+    "md5": "1f455b33aec2c91fef108bffcadf40fc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210103000.export.CSV.zip",
+    "compressed_bytes": 60980
+  },
+  {
+    "interval_utc": "20261210104500",
+    "md5": "da319d77f630eefb9e7eb3b43a737d10",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210104500.export.CSV.zip",
+    "compressed_bytes": 86655
+  },
+  {
+    "interval_utc": "20261210110000",
+    "md5": "d94db3a769994c2f1f3423945a61f072",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210110000.export.CSV.zip",
+    "compressed_bytes": 69220
+  },
+  {
+    "interval_utc": "20261210111500",
+    "md5": "9bea1bfc86b33b9051af742ef0e04594",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210111500.export.CSV.zip",
+    "compressed_bytes": 56851
+  },
+  {
+    "interval_utc": "20261210113000",
+    "md5": "9f9bdae62cc9bb260c2b311d4a2c22b9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210113000.export.CSV.zip",
+    "compressed_bytes": 96773
+  },
+  {
+    "interval_utc": "20261210114500",
+    "md5": "3249d9c33d67c6ebd8699e7f20792d12",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210114500.export.CSV.zip",
+    "compressed_bytes": 63298
+  },
+  {
+    "interval_utc": "20261210120000",
+    "md5": "c17397cf5ebb729494e38a1346378a3b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210120000.export.CSV.zip",
+    "compressed_bytes": 100192
+  },
+  {
+    "interval_utc": "20261210121500",
+    "md5": "88489c87cd7f3c675809547fb2172655",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210121500.export.CSV.zip",
+    "compressed_bytes": 66209
+  },
+  {
+    "interval_utc": "20261210123000",
+    "md5": "3459c8972b6786d320af372e9230a235",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210123000.export.CSV.zip",
+    "compressed_bytes": 79062
+  },
+  {
+    "interval_utc": "20261210124500",
+    "md5": "0a3bcc5e0d2ae3e36add121713c5f69b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210124500.export.CSV.zip",
+    "compressed_bytes": 88257
+  },
+  {
+    "interval_utc": "20261210130000",
+    "md5": "766dc28413a1b52e603685dea5651092",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210130000.export.CSV.zip",
+    "compressed_bytes": 80909
+  },
+  {
+    "interval_utc": "20261210131500",
+    "md5": "15f4c4631aa912ad3c92e6ee220dd33f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210131500.export.CSV.zip",
+    "compressed_bytes": 75331
+  },
+  {
+    "interval_utc": "20261210133000",
+    "md5": "768110e1e6796a442c4ea45efcc291de",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210133000.export.CSV.zip",
+    "compressed_bytes": 64570
+  },
+  {
+    "interval_utc": "20261210134500",
+    "md5": "9eab3e8ac7449b19daae7c259ecbcd1b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210134500.export.CSV.zip",
+    "compressed_bytes": 91795
+  },
+  {
+    "interval_utc": "20261210140000",
+    "md5": "55199059c2fb715d06389077869d768d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210140000.export.CSV.zip",
+    "compressed_bytes": 82525
+  },
+  {
+    "interval_utc": "20261210141500",
+    "md5": "139b9db9216655a70e0f7ed7fd268b66",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210141500.export.CSV.zip",
+    "compressed_bytes": 87500
+  },
+  {
+    "interval_utc": "20261210143000",
+    "md5": "9635bf7bebd6cbc67a5bf633391b5ad2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210143000.export.CSV.zip",
+    "compressed_bytes": 108884
+  },
+  {
+    "interval_utc": "20261210144500",
+    "md5": "8666072ad8642d19ce619baa67847988",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210144500.export.CSV.zip",
+    "compressed_bytes": 74324
+  },
+  {
+    "interval_utc": "20261210150000",
+    "md5": "3dd08523ec74a264241a86bc8788c215",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210150000.export.CSV.zip",
+    "compressed_bytes": 103859
+  },
+  {
+    "interval_utc": "20261210151500",
+    "md5": "4b3812506ac2dfdbd40f95d45f5fce26",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210151500.export.CSV.zip",
+    "compressed_bytes": 89613
+  },
+  {
+    "interval_utc": "20261210153000",
+    "md5": "006a08028af97940bcb8a5f7f0fe44ad",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210153000.export.CSV.zip",
+    "compressed_bytes": 109954
+  },
+  {
+    "interval_utc": "20261210154500",
+    "md5": "88fd797b803adee0b694982eb0452a85",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210154500.export.CSV.zip",
+    "compressed_bytes": 87888
+  },
+  {
+    "interval_utc": "20261210160000",
+    "md5": "93a4b0cc8d8bc1cd66198826b4950d5f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210160000.export.CSV.zip",
+    "compressed_bytes": 113234
+  },
+  {
+    "interval_utc": "20261210161500",
+    "md5": "7204aa004538f5d6570eae53e92ac5e9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210161500.export.CSV.zip",
+    "compressed_bytes": 80779
+  },
+  {
+    "interval_utc": "20261210163000",
+    "md5": "074ef97bb96d6c655112b1d3c543748a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210163000.export.CSV.zip",
+    "compressed_bytes": 104232
+  },
+  {
+    "interval_utc": "20261210164500",
+    "md5": "42b92ad47ad096a21d5bfef90eea46f3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210164500.export.CSV.zip",
+    "compressed_bytes": 78424
+  },
+  {
+    "interval_utc": "20261210170000",
+    "md5": "b6f9dc5d7008c76950947a37bc2f22a0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210170000.export.CSV.zip",
+    "compressed_bytes": 114460
+  },
+  {
+    "interval_utc": "20261210171500",
+    "md5": "9efb4bd43fc611cc851cd80eb0f4e354",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210171500.export.CSV.zip",
+    "compressed_bytes": 85213
+  },
+  {
+    "interval_utc": "20261210173000",
+    "md5": "19f8980945249fd9f242992c069252c6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210173000.export.CSV.zip",
+    "compressed_bytes": 94000
+  },
+  {
+    "interval_utc": "20261210174500",
+    "md5": "cb00695d759b3c9069470a702efb3f5c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210174500.export.CSV.zip",
+    "compressed_bytes": 80405
+  },
+  {
+    "interval_utc": "20261210180000",
+    "md5": "73877699983e7a9f7e259d27135bd809",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210180000.export.CSV.zip",
+    "compressed_bytes": 93727
+  },
+  {
+    "interval_utc": "20261210181500",
+    "md5": "41bceb3563c4b458642373291f2120ea",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210181500.export.CSV.zip",
+    "compressed_bytes": 87179
+  },
+  {
+    "interval_utc": "20261210183000",
+    "md5": "dd0d86a4fa69a562a8a0f831eae04b52",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210183000.export.CSV.zip",
+    "compressed_bytes": 105303
+  },
+  {
+    "interval_utc": "20261210184500",
+    "md5": "df22b585539a30049e6f4544caa519b4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210184500.export.CSV.zip",
+    "compressed_bytes": 83396
+  },
+  {
+    "interval_utc": "20261210190000",
+    "md5": "e8512788e50eb7e1641b8d834ff2fa82",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210190000.export.CSV.zip",
+    "compressed_bytes": 84524
+  },
+  {
+    "interval_utc": "20261210191500",
+    "md5": "3e176c67c6dc838aa0797df177244f71",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210191500.export.CSV.zip",
+    "compressed_bytes": 87098
+  },
+  {
+    "interval_utc": "20261210193000",
+    "md5": "909986d127973da55c9ed155c7fac60d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210193000.export.CSV.zip",
+    "compressed_bytes": 95428
+  },
+  {
+    "interval_utc": "20261210194500",
+    "md5": "1d521a364bdbe1339e33c3781ecaae61",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210194500.export.CSV.zip",
+    "compressed_bytes": 78539
+  },
+  {
+    "interval_utc": "20261210200000",
+    "md5": "9f7b5b294fa21032e21ed7f42f9a5baa",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210200000.export.CSV.zip",
+    "compressed_bytes": 70275
+  },
+  {
+    "interval_utc": "20261210201500",
+    "md5": "25aab5d9b089de4399b318d214efe4d6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210201500.export.CSV.zip",
+    "compressed_bytes": 67726
+  },
+  {
+    "interval_utc": "20261210203000",
+    "md5": "04a56fdc45b04f628ce3879326f7d47b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210203000.export.CSV.zip",
+    "compressed_bytes": 93191
+  },
+  {
+    "interval_utc": "20261210204500",
+    "md5": "5a6b992d4db1a55c48642b51d92c57fa",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210204500.export.CSV.zip",
+    "compressed_bytes": 92535
+  },
+  {
+    "interval_utc": "20261210210000",
+    "md5": "594b0d78c0b7d9f11c5d9d4da2594846",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210210000.export.CSV.zip",
+    "compressed_bytes": 82549
+  },
+  {
+    "interval_utc": "20261210211500",
+    "md5": "6c74b38e28efb7835b2269b0882db16d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210211500.export.CSV.zip",
+    "compressed_bytes": 77631
+  },
+  {
+    "interval_utc": "20261210213000",
+    "md5": "f1bed2ba3cb2cf5c0c9879619e9d4e6f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210213000.export.CSV.zip",
+    "compressed_bytes": 82828
+  },
+  {
+    "interval_utc": "20261210214500",
+    "md5": "664dba03185b8a4cec66e6c618e02f4d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210214500.export.CSV.zip",
+    "compressed_bytes": 72427
+  },
+  {
+    "interval_utc": "20261210220000",
+    "md5": "6ff4a54614fec72f7f340f0f02dd3a5b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210220000.export.CSV.zip",
+    "compressed_bytes": 67950
+  },
+  {
+    "interval_utc": "20261210221500",
+    "md5": "0fbfcfbb3d44279749a4c871c0dc3fdd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210221500.export.CSV.zip",
+    "compressed_bytes": 71614
+  },
+  {
+    "interval_utc": "20261210223000",
+    "md5": "47546dcf62ebef1c94cb01a210b387f3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210223000.export.CSV.zip",
+    "compressed_bytes": 79740
+  },
+  {
+    "interval_utc": "20261210224500",
+    "md5": "9d54037f6628aac50691d0ebd1917047",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210224500.export.CSV.zip",
+    "compressed_bytes": 78446
+  },
+  {
+    "interval_utc": "20261210230000",
+    "md5": "186d675eb36cea13b70d14494ecf56db",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210230000.export.CSV.zip",
+    "compressed_bytes": 79639
+  },
+  {
+    "interval_utc": "20261210231500",
+    "md5": "e1c558c15a49064014b563ad91abb7cd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210231500.export.CSV.zip",
+    "compressed_bytes": 68535
+  },
+  {
+    "interval_utc": "20261210233000",
+    "md5": "420141d868a285577a313975e911ddf7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210233000.export.CSV.zip",
+    "compressed_bytes": 66499
+  },
+  {
+    "interval_utc": "20261210234500",
+    "md5": "ae14427ba1e6862277e2e0c374328198",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261210234500.export.CSV.zip",
+    "compressed_bytes": 65222
+  },
+  {
+    "interval_utc": "20261211000000",
+    "md5": "3bfed119ba08715b3c795dfbec7cce18",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211000000.export.CSV.zip",
+    "compressed_bytes": 122653
+  },
+  {
+    "interval_utc": "20261211001500",
+    "md5": "fa9f1154b5508fefee0e3efbfabd2523",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211001500.export.CSV.zip",
+    "compressed_bytes": 104708
+  },
+  {
+    "interval_utc": "20261211003000",
+    "md5": "91b46c1fb59b8ceb05a14e2ed9a3f44c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211003000.export.CSV.zip",
+    "compressed_bytes": 95270
+  },
+  {
+    "interval_utc": "20261211004500",
+    "md5": "006aea6fca802f712f66dea5f87e633d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211004500.export.CSV.zip",
+    "compressed_bytes": 102555
+  },
+  {
+    "interval_utc": "20261211010000",
+    "md5": "78f1d5df8c6f1592ccf7fb1081eeecbb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211010000.export.CSV.zip",
+    "compressed_bytes": 81812
+  },
+  {
+    "interval_utc": "20261211011500",
+    "md5": "3af77c99407c3c0e931c9f2d20bf5275",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211011500.export.CSV.zip",
+    "compressed_bytes": 88354
+  },
+  {
+    "interval_utc": "20261211013000",
+    "md5": "ba08b9af9608642ac16b1956cc1ac4c8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211013000.export.CSV.zip",
+    "compressed_bytes": 59657
+  },
+  {
+    "interval_utc": "20261211014500",
+    "md5": "43bde175c621f4df9000cf669fa1af3c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211014500.export.CSV.zip",
+    "compressed_bytes": 75223
+  },
+  {
+    "interval_utc": "20261211020000",
+    "md5": "96b77a0cf5455593354737ca5daa569e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211020000.export.CSV.zip",
+    "compressed_bytes": 63469
+  },
+  {
+    "interval_utc": "20261211021500",
+    "md5": "5e285304f27b2cdaecb8e0b8a2342d6d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211021500.export.CSV.zip",
+    "compressed_bytes": 58642
+  },
+  {
+    "interval_utc": "20261211023000",
+    "md5": "b0d6d1218efd35d023678f8a8a70bb01",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211023000.export.CSV.zip",
+    "compressed_bytes": 76494
+  },
+  {
+    "interval_utc": "20261211024500",
+    "md5": "42e9384928caafd3483856805b4953f1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211024500.export.CSV.zip",
+    "compressed_bytes": 64660
+  },
+  {
+    "interval_utc": "20261211030000",
+    "md5": "83ead7a5f5bfcf5886020c75201d3ef7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211030000.export.CSV.zip",
+    "compressed_bytes": 65363
+  },
+  {
+    "interval_utc": "20261211031500",
+    "md5": "a1350162ee0ff588d29b5e752e8756e0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211031500.export.CSV.zip",
+    "compressed_bytes": 68535
+  },
+  {
+    "interval_utc": "20261211033000",
+    "md5": "a790f7c8738f889d92637b832f83244c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211033000.export.CSV.zip",
+    "compressed_bytes": 71108
+  },
+  {
+    "interval_utc": "20261211034500",
+    "md5": "f5d8676cab525514e686090fe469c939",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211034500.export.CSV.zip",
+    "compressed_bytes": 68007
+  },
+  {
+    "interval_utc": "20261211040000",
+    "md5": "366c589bc21c712c7fe2b9b8b0945b7d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211040000.export.CSV.zip",
+    "compressed_bytes": 60330
+  },
+  {
+    "interval_utc": "20261211041500",
+    "md5": "02e59eafcc933fd664ee36d65ac6239a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211041500.export.CSV.zip",
+    "compressed_bytes": 67491
+  },
+  {
+    "interval_utc": "20261211043000",
+    "md5": "ee4d4fe09614e6cb2f5592c26cd55915",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211043000.export.CSV.zip",
+    "compressed_bytes": 59826
+  },
+  {
+    "interval_utc": "20261211044500",
+    "md5": "c9da804be97e12ebb724da7854028496",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211044500.export.CSV.zip",
+    "compressed_bytes": 56962
+  },
+  {
+    "interval_utc": "20261211050000",
+    "md5": "a5a3685f4328ff7ecdd55f191c7c4a00",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211050000.export.CSV.zip",
+    "compressed_bytes": 36436
+  },
+  {
+    "interval_utc": "20261211051500",
+    "md5": "f8cb4402ba70ceff2de6befe5600707f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211051500.export.CSV.zip",
+    "compressed_bytes": 43725
+  },
+  {
+    "interval_utc": "20261211053000",
+    "md5": "906e85889e4021d878d15b98aa387900",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211053000.export.CSV.zip",
+    "compressed_bytes": 56213
+  },
+  {
+    "interval_utc": "20261211054500",
+    "md5": "cd8aca7e9e160f444a79aaeed4a94efd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211054500.export.CSV.zip",
+    "compressed_bytes": 56595
+  },
+  {
+    "interval_utc": "20261211060000",
+    "md5": "a696be0c44d02d8b93416f1d58d277f8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211060000.export.CSV.zip",
+    "compressed_bytes": 61573
+  },
+  {
+    "interval_utc": "20261211061500",
+    "md5": "eda7da81cf52fa3f4d5988ed378958b5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211061500.export.CSV.zip",
+    "compressed_bytes": 69251
+  },
+  {
+    "interval_utc": "20261211063000",
+    "md5": "c89942e14e9743dd3809c75ff488bedb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211063000.export.CSV.zip",
+    "compressed_bytes": 77798
+  },
+  {
+    "interval_utc": "20261211064500",
+    "md5": "1be380fe69d6d266b2d18c00f3a142dc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211064500.export.CSV.zip",
+    "compressed_bytes": 49823
+  },
+  {
+    "interval_utc": "20261211070000",
+    "md5": "6aef6f4e7abf0d3d0b88e9003719b8e7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211070000.export.CSV.zip",
+    "compressed_bytes": 62750
+  },
+  {
+    "interval_utc": "20261211071500",
+    "md5": "1de39135fbdcebc285f70263c041bb5a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211071500.export.CSV.zip",
+    "compressed_bytes": 77222
+  },
+  {
+    "interval_utc": "20261211073000",
+    "md5": "9a623fadd891c623b7a1294e4b9700c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211073000.export.CSV.zip",
+    "compressed_bytes": 60176
+  },
+  {
+    "interval_utc": "20261211074500",
+    "md5": "3dbe2a7b40d8f95e574cadaf5edc60a7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211074500.export.CSV.zip",
+    "compressed_bytes": 60045
+  },
+  {
+    "interval_utc": "20261211080000",
+    "md5": "ebdf02826fd74037d149eff129abed1c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211080000.export.CSV.zip",
+    "compressed_bytes": 70163
+  },
+  {
+    "interval_utc": "20261211081500",
+    "md5": "fe5a7b29f7abe1e88515341fd68aaaa8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211081500.export.CSV.zip",
+    "compressed_bytes": 49347
+  },
+  {
+    "interval_utc": "20261211083000",
+    "md5": "4f157df6b2de04ffaeedb05ea6cde3b8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211083000.export.CSV.zip",
+    "compressed_bytes": 72192
+  },
+  {
+    "interval_utc": "20261211084500",
+    "md5": "830e04c86b42339661be5c8aaf72d75b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211084500.export.CSV.zip",
+    "compressed_bytes": 65059
+  },
+  {
+    "interval_utc": "20261211090000",
+    "md5": "55ba870e54e53984399b85863dd45708",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211090000.export.CSV.zip",
+    "compressed_bytes": 62351
+  },
+  {
+    "interval_utc": "20261211091500",
+    "md5": "8f0f6fbe989ddb02f5ef348fc8fa1400",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211091500.export.CSV.zip",
+    "compressed_bytes": 61482
+  },
+  {
+    "interval_utc": "20261211093000",
+    "md5": "7fc4987e7d254dc045a72e574c6175dc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211093000.export.CSV.zip",
+    "compressed_bytes": 53326
+  },
+  {
+    "interval_utc": "20261211094500",
+    "md5": "6b48367d5cb1194aa316877929c38ee9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211094500.export.CSV.zip",
+    "compressed_bytes": 53703
+  },
+  {
+    "interval_utc": "20261211100000",
+    "md5": "599a14695005a476e4d1ed64d5ef2821",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211100000.export.CSV.zip",
+    "compressed_bytes": 52937
+  },
+  {
+    "interval_utc": "20261211101500",
+    "md5": "9eb40f330eb0bc2d41309bb9d91eccb2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211101500.export.CSV.zip",
+    "compressed_bytes": 70185
+  },
+  {
+    "interval_utc": "20261211103000",
+    "md5": "62132387de3dd569ffb64984bc76c752",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211103000.export.CSV.zip",
+    "compressed_bytes": 52137
+  },
+  {
+    "interval_utc": "20261211104500",
+    "md5": "2f8af7ae2ce6f8017ac5920021acb5d4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211104500.export.CSV.zip",
+    "compressed_bytes": 75670
+  },
+  {
+    "interval_utc": "20261211110000",
+    "md5": "f0b1a450ddf0fc8c402bc45b2321bafc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211110000.export.CSV.zip",
+    "compressed_bytes": 76772
+  },
+  {
+    "interval_utc": "20261211111500",
+    "md5": "5f34f78c435e55792df0385f87871b51",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211111500.export.CSV.zip",
+    "compressed_bytes": 55575
+  },
+  {
+    "interval_utc": "20261211113000",
+    "md5": "4371b480354df54d96a3857bcfaa92c2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211113000.export.CSV.zip",
+    "compressed_bytes": 64970
+  },
+  {
+    "interval_utc": "20261211114500",
+    "md5": "79b356c9ce752c5ec17f91ca5ba2c739",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211114500.export.CSV.zip",
+    "compressed_bytes": 60255
+  },
+  {
+    "interval_utc": "20261211120000",
+    "md5": "4946d5c02d5300bb4ad2a3f962404c4c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211120000.export.CSV.zip",
+    "compressed_bytes": 69992
+  },
+  {
+    "interval_utc": "20261211121500",
+    "md5": "cf9eec4b45312b15746710ae630186c2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211121500.export.CSV.zip",
+    "compressed_bytes": 93816
+  },
+  {
+    "interval_utc": "20261211123000",
+    "md5": "4650cc61895dbf8fe76ce3e85076ee57",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211123000.export.CSV.zip",
+    "compressed_bytes": 81098
+  },
+  {
+    "interval_utc": "20261211124500",
+    "md5": "f4bf22cffb7869fa7a837db96b01e98a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211124500.export.CSV.zip",
+    "compressed_bytes": 73447
+  },
+  {
+    "interval_utc": "20261211130000",
+    "md5": "25d1f0d8f2b8518a3842987b26f1c964",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211130000.export.CSV.zip",
+    "compressed_bytes": 114785
+  },
+  {
+    "interval_utc": "20261211131500",
+    "md5": "c86740669c79fb4123628a701d8a1732",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211131500.export.CSV.zip",
+    "compressed_bytes": 58720
+  },
+  {
+    "interval_utc": "20261211133000",
+    "md5": "775faafc64991c3341693b2f0cdc6ca3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211133000.export.CSV.zip",
+    "compressed_bytes": 78567
+  },
+  {
+    "interval_utc": "20261211134500",
+    "md5": "da786729986e821b80174faacb9ebc65",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211134500.export.CSV.zip",
+    "compressed_bytes": 76849
+  },
+  {
+    "interval_utc": "20261211140000",
+    "md5": "71683590b6825c40e78e55db6e590231",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211140000.export.CSV.zip",
+    "compressed_bytes": 94885
+  },
+  {
+    "interval_utc": "20261211141500",
+    "md5": "cfdf2717ce929eaf456b3b0f8a3e1bb2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211141500.export.CSV.zip",
+    "compressed_bytes": 73330
+  },
+  {
+    "interval_utc": "20261211143000",
+    "md5": "73e812a7c3a642ca86463078160e38c1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211143000.export.CSV.zip",
+    "compressed_bytes": 88931
+  },
+  {
+    "interval_utc": "20261211144500",
+    "md5": "9d278f9d272ddf09acea27536f6a03e7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211144500.export.CSV.zip",
+    "compressed_bytes": 92672
+  },
+  {
+    "interval_utc": "20261211150000",
+    "md5": "75b3f8a80ec95f0afb2e5bd8e12f8204",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211150000.export.CSV.zip",
+    "compressed_bytes": 86968
+  },
+  {
+    "interval_utc": "20261211151500",
+    "md5": "cbf33088d1d17856f2c38bc300a4242e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211151500.export.CSV.zip",
+    "compressed_bytes": 92383
+  },
+  {
+    "interval_utc": "20261211153000",
+    "md5": "b14b66b3c35b50bd52db095f6d8b245e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211153000.export.CSV.zip",
+    "compressed_bytes": 92254
+  },
+  {
+    "interval_utc": "20261211154500",
+    "md5": "d0256c06c755d43caa8ccd33a6da0b6d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211154500.export.CSV.zip",
+    "compressed_bytes": 71722
+  },
+  {
+    "interval_utc": "20261211160000",
+    "md5": "4487d83ea4ab38fa3dd2cd0054b4c16d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211160000.export.CSV.zip",
+    "compressed_bytes": 105002
+  },
+  {
+    "interval_utc": "20261211161500",
+    "md5": "6aba54db0c61864b63132fef7a17a4bf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211161500.export.CSV.zip",
+    "compressed_bytes": 75645
+  },
+  {
+    "interval_utc": "20261211163000",
+    "md5": "e0a0e73c24fcbc23267c6c397b8a2b4b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211163000.export.CSV.zip",
+    "compressed_bytes": 84138
+  },
+  {
+    "interval_utc": "20261211164500",
+    "md5": "5c6ef630f99cb3f5816c5e69947f6103",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211164500.export.CSV.zip",
+    "compressed_bytes": 99312
+  },
+  {
+    "interval_utc": "20261211170000",
+    "md5": "edd4284b851bfdfa892b632360a3a9c0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211170000.export.CSV.zip",
+    "compressed_bytes": 82093
+  },
+  {
+    "interval_utc": "20261211171500",
+    "md5": "9a1755be41cb1116143b370d59f83044",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211171500.export.CSV.zip",
+    "compressed_bytes": 80754
+  },
+  {
+    "interval_utc": "20261211173000",
+    "md5": "02a84d87bc4b744c560d7c8827e35317",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211173000.export.CSV.zip",
+    "compressed_bytes": 110191
+  },
+  {
+    "interval_utc": "20261211174500",
+    "md5": "13ab4b4ab378ba07cd3a823fb539bd5d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211174500.export.CSV.zip",
+    "compressed_bytes": 88774
+  },
+  {
+    "interval_utc": "20261211180000",
+    "md5": "ae83a68acf4ccc0c8dd53a2e2723753f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211180000.export.CSV.zip",
+    "compressed_bytes": 66755
+  },
+  {
+    "interval_utc": "20261211181500",
+    "md5": "415cd03971466c33ee729d450bf28420",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211181500.export.CSV.zip",
+    "compressed_bytes": 89940
+  },
+  {
+    "interval_utc": "20261211183000",
+    "md5": "b1ac39bf2ce6c2ea5256e38d87f97e3d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211183000.export.CSV.zip",
+    "compressed_bytes": 78502
+  },
+  {
+    "interval_utc": "20261211184500",
+    "md5": "d035b00c0493b0db7539e91b20973a2a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211184500.export.CSV.zip",
+    "compressed_bytes": 69810
+  },
+  {
+    "interval_utc": "20261211190000",
+    "md5": "d64c6a66fc910a5a89e850f4aa4d9797",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211190000.export.CSV.zip",
+    "compressed_bytes": 90640
+  },
+  {
+    "interval_utc": "20261211191500",
+    "md5": "c3be36d97d416d249d3dbb6dab164177",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211191500.export.CSV.zip",
+    "compressed_bytes": 95463
+  },
+  {
+    "interval_utc": "20261211193000",
+    "md5": "fd8102dece81298b7b4b16d73bcb2e15",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211193000.export.CSV.zip",
+    "compressed_bytes": 82539
+  },
+  {
+    "interval_utc": "20261211194500",
+    "md5": "25b839460456f7ad8abee4a46a52502d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211194500.export.CSV.zip",
+    "compressed_bytes": 73773
+  },
+  {
+    "interval_utc": "20261211200000",
+    "md5": "983135e5a30f4f96311586b53f1523c8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211200000.export.CSV.zip",
+    "compressed_bytes": 107202
+  },
+  {
+    "interval_utc": "20261211201500",
+    "md5": "91ef1fd2da38ff614cc6fd003f4870e5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211201500.export.CSV.zip",
+    "compressed_bytes": 59893
+  },
+  {
+    "interval_utc": "20261211203000",
+    "md5": "fa54d8002c9aedf5f5ea1c0b12e931e7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211203000.export.CSV.zip",
+    "compressed_bytes": 59837
+  },
+  {
+    "interval_utc": "20261211204500",
+    "md5": "d7cf2d95d3debfda1c6abc342d495383",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211204500.export.CSV.zip",
+    "compressed_bytes": 50538
+  },
+  {
+    "interval_utc": "20261211210000",
+    "md5": "523e58493b4f2c7b0824e0e6cf9ec7d0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211210000.export.CSV.zip",
+    "compressed_bytes": 82332
+  },
+  {
+    "interval_utc": "20261211211500",
+    "md5": "8906ca4489487960927446b9d3aa4196",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211211500.export.CSV.zip",
+    "compressed_bytes": 82119
+  },
+  {
+    "interval_utc": "20261211213000",
+    "md5": "52ba2c4442279e18500975ba981b7e82",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211213000.export.CSV.zip",
+    "compressed_bytes": 77671
+  },
+  {
+    "interval_utc": "20261211214500",
+    "md5": "44f51e1e29c28d2d2e887f52e973d7fb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211214500.export.CSV.zip",
+    "compressed_bytes": 64337
+  },
+  {
+    "interval_utc": "20261211220000",
+    "md5": "94fc78b2e10fe0af32f26c43cb5d4712",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211220000.export.CSV.zip",
+    "compressed_bytes": 59144
+  },
+  {
+    "interval_utc": "20261211221500",
+    "md5": "404ca9ad0cdce6dcdffc37142f8accd3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211221500.export.CSV.zip",
+    "compressed_bytes": 57569
+  },
+  {
+    "interval_utc": "20261211223000",
+    "md5": "07c57cdae941317481b2be2f135fee94",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211223000.export.CSV.zip",
+    "compressed_bytes": 62794
+  },
+  {
+    "interval_utc": "20261211224500",
+    "md5": "ebd74258fdd350f339014d79a4d1059d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211224500.export.CSV.zip",
+    "compressed_bytes": 74793
+  },
+  {
+    "interval_utc": "20261211230000",
+    "md5": "e638e8a730ff26cdaf4d414e252ea373",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211230000.export.CSV.zip",
+    "compressed_bytes": 55107
+  },
+  {
+    "interval_utc": "20261211231500",
+    "md5": "fccc3072322aeb8186cb35dea66e0d76",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211231500.export.CSV.zip",
+    "compressed_bytes": 66324
+  },
+  {
+    "interval_utc": "20261211233000",
+    "md5": "77194314d676bfdb781e9f49ad76f79e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211233000.export.CSV.zip",
+    "compressed_bytes": 51216
+  },
+  {
+    "interval_utc": "20261211234500",
+    "md5": "76608ded0e8ab52b66c53452958d4ebf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261211234500.export.CSV.zip",
+    "compressed_bytes": 48168
+  },
+  {
+    "interval_utc": "20261212000000",
+    "md5": "d74cc050eef8de295c7ecdd5ee4bdb37",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212000000.export.CSV.zip",
+    "compressed_bytes": 98180
+  },
+  {
+    "interval_utc": "20261212001500",
+    "md5": "bf90a148186c13a29cce82c2aff4afd9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212001500.export.CSV.zip",
+    "compressed_bytes": 142533
+  },
+  {
+    "interval_utc": "20261212003000",
+    "md5": "efecbc1934dc97c2bbfb6d53e98dc864",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212003000.export.CSV.zip",
+    "compressed_bytes": 70392
+  },
+  {
+    "interval_utc": "20261212004500",
+    "md5": "6f7e971c80fd450e3e0c3ec5fcd6be1c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212004500.export.CSV.zip",
+    "compressed_bytes": 69011
+  },
+  {
+    "interval_utc": "20261212010000",
+    "md5": "955e39ae4370831ef9fe9c8214acb271",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212010000.export.CSV.zip",
+    "compressed_bytes": 59272
+  },
+  {
+    "interval_utc": "20261212011500",
+    "md5": "4e2e1f3a2ab4dfe857372fcc08e1431d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212011500.export.CSV.zip",
+    "compressed_bytes": 60947
+  },
+  {
+    "interval_utc": "20261212013000",
+    "md5": "568b94b37edb09014615ba56ba82d9c0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212013000.export.CSV.zip",
+    "compressed_bytes": 50806
+  },
+  {
+    "interval_utc": "20261212014500",
+    "md5": "e4a1e9e34b4349838ef891ce13d93c19",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212014500.export.CSV.zip",
+    "compressed_bytes": 60278
+  },
+  {
+    "interval_utc": "20261212020000",
+    "md5": "c6c92ea6153ad3afc9a06d2717f8c0f6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212020000.export.CSV.zip",
+    "compressed_bytes": 54717
+  },
+  {
+    "interval_utc": "20261212021500",
+    "md5": "92bb3ab0c9d068333363dffbf4d8f119",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212021500.export.CSV.zip",
+    "compressed_bytes": 64782
+  },
+  {
+    "interval_utc": "20261212023000",
+    "md5": "09d257ec4ba38be20d3e9e2766f39f34",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212023000.export.CSV.zip",
+    "compressed_bytes": 70849
+  },
+  {
+    "interval_utc": "20261212024500",
+    "md5": "b3366163026bd716806d0990612502ce",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212024500.export.CSV.zip",
+    "compressed_bytes": 33331
+  },
+  {
+    "interval_utc": "20261212030000",
+    "md5": "243913fa02e389f880511551420e116c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212030000.export.CSV.zip",
+    "compressed_bytes": 54874
+  },
+  {
+    "interval_utc": "20261212031500",
+    "md5": "ab522d6b825db0d1f7e5901c3e2f1583",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212031500.export.CSV.zip",
+    "compressed_bytes": 54947
+  },
+  {
+    "interval_utc": "20261212033000",
+    "md5": "88b438a7e5e8ef01b9ad007f64762f49",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212033000.export.CSV.zip",
+    "compressed_bytes": 44477
+  },
+  {
+    "interval_utc": "20261212034500",
+    "md5": "be58979097c7c46ada6af0a56ba21a04",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212034500.export.CSV.zip",
+    "compressed_bytes": 54749
+  },
+  {
+    "interval_utc": "20261212040000",
+    "md5": "0df5ab716729cdd23535672cf6009e5f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212040000.export.CSV.zip",
+    "compressed_bytes": 42818
+  },
+  {
+    "interval_utc": "20261212041500",
+    "md5": "8e5daa137176f7ffc433d92fcefa5c6d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212041500.export.CSV.zip",
+    "compressed_bytes": 49368
+  },
+  {
+    "interval_utc": "20261212043000",
+    "md5": "2a3de64f11913eb73c4b207e1945c072",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212043000.export.CSV.zip",
+    "compressed_bytes": 44928
+  },
+  {
+    "interval_utc": "20261212044500",
+    "md5": "9bd84c7e752078cff1545f72399137b4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212044500.export.CSV.zip",
+    "compressed_bytes": 44868
+  },
+  {
+    "interval_utc": "20261212050000",
+    "md5": "578078254d41e0ebb30321980258fafe",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212050000.export.CSV.zip",
+    "compressed_bytes": 36420
+  },
+  {
+    "interval_utc": "20261212051500",
+    "md5": "4e1128376958f94ab6a998e18fd129f5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212051500.export.CSV.zip",
+    "compressed_bytes": 42083
+  },
+  {
+    "interval_utc": "20261212053000",
+    "md5": "61701d4d138bfa914d368aa850f2f76d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212053000.export.CSV.zip",
+    "compressed_bytes": 46355
+  },
+  {
+    "interval_utc": "20261212054500",
+    "md5": "94381fafe1590e833c2e5a6d960dbcc2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212054500.export.CSV.zip",
+    "compressed_bytes": 34855
+  },
+  {
+    "interval_utc": "20261212060000",
+    "md5": "30daafb40d708f4c8e0414272b42ecd2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212060000.export.CSV.zip",
+    "compressed_bytes": 28702
+  },
+  {
+    "interval_utc": "20261212061500",
+    "md5": "3dc5edafa7c4ae7356919d7ef4afb7de",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212061500.export.CSV.zip",
+    "compressed_bytes": 29320
+  },
+  {
+    "interval_utc": "20261212063000",
+    "md5": "2a037a624b588641a3b5429667ba4100",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212063000.export.CSV.zip",
+    "compressed_bytes": 47604
+  },
+  {
+    "interval_utc": "20261212064500",
+    "md5": "41706fc7d25a64ad289775328a5ee55b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212064500.export.CSV.zip",
+    "compressed_bytes": 36119
+  },
+  {
+    "interval_utc": "20261212070000",
+    "md5": "0dd276b895450d1ce2d4bef75bc2f0c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212070000.export.CSV.zip",
+    "compressed_bytes": 52089
+  },
+  {
+    "interval_utc": "20261212071500",
+    "md5": "0138d48e5bc8c3fef068dfccc4184396",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212071500.export.CSV.zip",
+    "compressed_bytes": 34604
+  },
+  {
+    "interval_utc": "20261212073000",
+    "md5": "33cf9e6e28b68c6e71fa63c2251c296d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212073000.export.CSV.zip",
+    "compressed_bytes": 49974
+  },
+  {
+    "interval_utc": "20261212074500",
+    "md5": "8a3126b6b7b7901f5b5b90bc984bc713",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212074500.export.CSV.zip",
+    "compressed_bytes": 35891
+  },
+  {
+    "interval_utc": "20261212080000",
+    "md5": "f3fc85289c584a7d85788554387aa2f1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212080000.export.CSV.zip",
+    "compressed_bytes": 41548
+  },
+  {
+    "interval_utc": "20261212081500",
+    "md5": "1e655095ec0499416a2f4ee3e1bbaad5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212081500.export.CSV.zip",
+    "compressed_bytes": 39401
+  },
+  {
+    "interval_utc": "20261212083000",
+    "md5": "7dcfdf0b90212d57b388ceaba40ed1de",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212083000.export.CSV.zip",
+    "compressed_bytes": 38313
+  },
+  {
+    "interval_utc": "20261212084500",
+    "md5": "9593e9cbc32489d264b9dbcd5a45be1e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212084500.export.CSV.zip",
+    "compressed_bytes": 35950
+  },
+  {
+    "interval_utc": "20261212090000",
+    "md5": "24d38de174a40ee477046de4309788b2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212090000.export.CSV.zip",
+    "compressed_bytes": 29991
+  },
+  {
+    "interval_utc": "20261212091500",
+    "md5": "275153c0b56a168e94d556be8baa69e1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212091500.export.CSV.zip",
+    "compressed_bytes": 54830
+  },
+  {
+    "interval_utc": "20261212093000",
+    "md5": "3ac0e860a4e7a3752276e5929d1ee5c7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212093000.export.CSV.zip",
+    "compressed_bytes": 43220
+  },
+  {
+    "interval_utc": "20261212094500",
+    "md5": "013e4bad0644ef5d9bced760491647c8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212094500.export.CSV.zip",
+    "compressed_bytes": 38276
+  },
+  {
+    "interval_utc": "20261212100000",
+    "md5": "b96d19905c94be2819ee7abc6165bf20",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212100000.export.CSV.zip",
+    "compressed_bytes": 34788
+  },
+  {
+    "interval_utc": "20261212101500",
+    "md5": "6e9cba3f2ac6494c597d290f48ebcff0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212101500.export.CSV.zip",
+    "compressed_bytes": 43664
+  },
+  {
+    "interval_utc": "20261212103000",
+    "md5": "4d37f2930ac2d80982a53b4f4fe8c064",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212103000.export.CSV.zip",
+    "compressed_bytes": 39743
+  },
+  {
+    "interval_utc": "20261212104500",
+    "md5": "dcc90cba7ef886a59ffc3a9598a58670",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212104500.export.CSV.zip",
+    "compressed_bytes": 47769
+  },
+  {
+    "interval_utc": "20261212110000",
+    "md5": "a986a2dc9ce76b8fbe9eca5a669c90a1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212110000.export.CSV.zip",
+    "compressed_bytes": 39572
+  },
+  {
+    "interval_utc": "20261212111500",
+    "md5": "08dceb2412f83058d44ee11492fa4417",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212111500.export.CSV.zip",
+    "compressed_bytes": 33426
+  },
+  {
+    "interval_utc": "20261212113000",
+    "md5": "1a193409e03d4f90c1aee1d02d18f5db",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212113000.export.CSV.zip",
+    "compressed_bytes": 62355
+  },
+  {
+    "interval_utc": "20261212114500",
+    "md5": "a41d6a71cb921cf0bd9710d247e77ccc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212114500.export.CSV.zip",
+    "compressed_bytes": 39358
+  },
+  {
+    "interval_utc": "20261212120000",
+    "md5": "e2f0d8824f155bb8dc20aef8f2c9301e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212120000.export.CSV.zip",
+    "compressed_bytes": 42865
+  },
+  {
+    "interval_utc": "20261212121500",
+    "md5": "fcf7ccbb632ee04a506d9f60037e3b6e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212121500.export.CSV.zip",
+    "compressed_bytes": 43758
+  },
+  {
+    "interval_utc": "20261212123000",
+    "md5": "5d39c85bca41a128239bf553dd229e24",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212123000.export.CSV.zip",
+    "compressed_bytes": 46924
+  },
+  {
+    "interval_utc": "20261212124500",
+    "md5": "5cd8b1e10d4bdb0200b946333ac0c200",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212124500.export.CSV.zip",
+    "compressed_bytes": 50017
+  },
+  {
+    "interval_utc": "20261212130000",
+    "md5": "3cbfb8817c8aef5890055be208c30122",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212130000.export.CSV.zip",
+    "compressed_bytes": 46357
+  },
+  {
+    "interval_utc": "20261212131500",
+    "md5": "3ace55fe698b2e118e4b6e4d1feb039b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212131500.export.CSV.zip",
+    "compressed_bytes": 36864
+  },
+  {
+    "interval_utc": "20261212133000",
+    "md5": "f52882fec012fd1c4eace1b0da1cabfc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212133000.export.CSV.zip",
+    "compressed_bytes": 40751
+  },
+  {
+    "interval_utc": "20261212134500",
+    "md5": "b94830af19aa5a1c63b30c47b394a84f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212134500.export.CSV.zip",
+    "compressed_bytes": 38509
+  },
+  {
+    "interval_utc": "20261212140000",
+    "md5": "ebc6a7d5466b62150f042313335e4605",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212140000.export.CSV.zip",
+    "compressed_bytes": 37416
+  },
+  {
+    "interval_utc": "20261212141500",
+    "md5": "f575f70387822e71abde0cc79820ff09",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212141500.export.CSV.zip",
+    "compressed_bytes": 32014
+  },
+  {
+    "interval_utc": "20261212143000",
+    "md5": "6efc91381670cf515889f7e12b5ea604",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212143000.export.CSV.zip",
+    "compressed_bytes": 49580
+  },
+  {
+    "interval_utc": "20261212144500",
+    "md5": "11afc96176778239ae8c77f06829400b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212144500.export.CSV.zip",
+    "compressed_bytes": 47241
+  },
+  {
+    "interval_utc": "20261212150000",
+    "md5": "337c7632b78816f573f98a05c4095b82",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212150000.export.CSV.zip",
+    "compressed_bytes": 35292
+  },
+  {
+    "interval_utc": "20261212151500",
+    "md5": "041922f4f56c0d94f1c5c703297f187b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212151500.export.CSV.zip",
+    "compressed_bytes": 36425
+  },
+  {
+    "interval_utc": "20261212153000",
+    "md5": "df8bbd2c1e7649122dcaa3d315d650ea",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212153000.export.CSV.zip",
+    "compressed_bytes": 32572
+  },
+  {
+    "interval_utc": "20261212154500",
+    "md5": "a745d8443732264fdc3b58fe8c956810",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212154500.export.CSV.zip",
+    "compressed_bytes": 34617
+  },
+  {
+    "interval_utc": "20261212160000",
+    "md5": "94f71ebfa2d90d44039a6d44e218681b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212160000.export.CSV.zip",
+    "compressed_bytes": 55174
+  },
+  {
+    "interval_utc": "20261212161500",
+    "md5": "70699c79389a2c0395dec358b93086b3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212161500.export.CSV.zip",
+    "compressed_bytes": 47786
+  },
+  {
+    "interval_utc": "20261212163000",
+    "md5": "48d0c8b5e012ba1ed64b04751e36ea21",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212163000.export.CSV.zip",
+    "compressed_bytes": 47550
+  },
+  {
+    "interval_utc": "20261212164500",
+    "md5": "b2366c278dc264d21e8e1a8dc4d78bf0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212164500.export.CSV.zip",
+    "compressed_bytes": 71390
+  },
+  {
+    "interval_utc": "20261212170000",
+    "md5": "9f34eaad62d1462b0d9dd70857639fb4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212170000.export.CSV.zip",
+    "compressed_bytes": 36710
+  },
+  {
+    "interval_utc": "20261212171500",
+    "md5": "3d05efe356a2a7087c5d2bf5bcae2739",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212171500.export.CSV.zip",
+    "compressed_bytes": 43329
+  },
+  {
+    "interval_utc": "20261212173000",
+    "md5": "d216cc929e2e3453591e1689f95ef104",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212173000.export.CSV.zip",
+    "compressed_bytes": 42133
+  },
+  {
+    "interval_utc": "20261212174500",
+    "md5": "0bd26cc8c8bf629b8f8cbd558af7a1fc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212174500.export.CSV.zip",
+    "compressed_bytes": 45037
+  },
+  {
+    "interval_utc": "20261212180000",
+    "md5": "d88556205722da97078dc11f4bd9b2b3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212180000.export.CSV.zip",
+    "compressed_bytes": 29479
+  },
+  {
+    "interval_utc": "20261212181500",
+    "md5": "6ce4f5575b9221e34e2dd629133047a2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212181500.export.CSV.zip",
+    "compressed_bytes": 49778
+  },
+  {
+    "interval_utc": "20261212183000",
+    "md5": "16d16ea6ee54025ac237974ce0ec23fb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212183000.export.CSV.zip",
+    "compressed_bytes": 37905
+  },
+  {
+    "interval_utc": "20261212184500",
+    "md5": "3ba45219d950c609aaf19a6beb0d425f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212184500.export.CSV.zip",
+    "compressed_bytes": 44892
+  },
+  {
+    "interval_utc": "20261212190000",
+    "md5": "8b8bf0df26d91e115dbe1fece4862571",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212190000.export.CSV.zip",
+    "compressed_bytes": 47176
+  },
+  {
+    "interval_utc": "20261212191500",
+    "md5": "6c8579c9ff2ed7736c577a5ad5145213",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212191500.export.CSV.zip",
+    "compressed_bytes": 41056
+  },
+  {
+    "interval_utc": "20261212193000",
+    "md5": "d95518d18f20985bf08bb8554f637274",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212193000.export.CSV.zip",
+    "compressed_bytes": 41498
+  },
+  {
+    "interval_utc": "20261212194500",
+    "md5": "ec7060ddf99f478c2d391747be2e4640",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212194500.export.CSV.zip",
+    "compressed_bytes": 43991
+  },
+  {
+    "interval_utc": "20261212200000",
+    "md5": "f7311fc9db93623fd2eb6c9bcfa949cd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212200000.export.CSV.zip",
+    "compressed_bytes": 32470
+  },
+  {
+    "interval_utc": "20261212201500",
+    "md5": "adde74418d1ebcd8469fc0282c0437f7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212201500.export.CSV.zip",
+    "compressed_bytes": 25505
+  },
+  {
+    "interval_utc": "20261212203000",
+    "md5": "a0bf448f6dd48c2f58dff31f425a154b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212203000.export.CSV.zip",
+    "compressed_bytes": 34730
+  },
+  {
+    "interval_utc": "20261212204500",
+    "md5": "f96c4c40a9fd38fe25bda6a187a52b6d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212204500.export.CSV.zip",
+    "compressed_bytes": 31624
+  },
+  {
+    "interval_utc": "20261212210000",
+    "md5": "437bc751295b1b91a66ca721a0ef1cac",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212210000.export.CSV.zip",
+    "compressed_bytes": 38008
+  },
+  {
+    "interval_utc": "20261212211500",
+    "md5": "91853444c43c9ca2809a747cf386b17e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212211500.export.CSV.zip",
+    "compressed_bytes": 39442
+  },
+  {
+    "interval_utc": "20261212213000",
+    "md5": "06c56cfc285409198fd1e96927c545dd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212213000.export.CSV.zip",
+    "compressed_bytes": 40600
+  },
+  {
+    "interval_utc": "20261212214500",
+    "md5": "ae90830a3cbcf4629aa70dc5354e6e04",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212214500.export.CSV.zip",
+    "compressed_bytes": 29262
+  },
+  {
+    "interval_utc": "20261212220000",
+    "md5": "8db77fc80a2a8bb507bb8e79e32182d6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212220000.export.CSV.zip",
+    "compressed_bytes": 19829
+  },
+  {
+    "interval_utc": "20261212221500",
+    "md5": "5ed5c380f1e1a3dde103393ef686a067",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212221500.export.CSV.zip",
+    "compressed_bytes": 32783
+  },
+  {
+    "interval_utc": "20261212223000",
+    "md5": "b0f2187b6637e4945adf7382a278967b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212223000.export.CSV.zip",
+    "compressed_bytes": 30162
+  },
+  {
+    "interval_utc": "20261212224500",
+    "md5": "c37ac540922633e7a38746657b02c40d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212224500.export.CSV.zip",
+    "compressed_bytes": 30977
+  },
+  {
+    "interval_utc": "20261212230000",
+    "md5": "efbd1b8cc9fada70998aae6e234d5426",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212230000.export.CSV.zip",
+    "compressed_bytes": 32462
+  },
+  {
+    "interval_utc": "20261212231500",
+    "md5": "756ef49e80b01bc96918d202afb69c03",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212231500.export.CSV.zip",
+    "compressed_bytes": 28389
+  },
+  {
+    "interval_utc": "20261212233000",
+    "md5": "b26b46a6462a648ccc4a5b487501f994",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212233000.export.CSV.zip",
+    "compressed_bytes": 38478
+  },
+  {
+    "interval_utc": "20261212234500",
+    "md5": "fc5fa425f4f56b321cbab9a96b4a7976",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261212234500.export.CSV.zip",
+    "compressed_bytes": 18285
+  },
+  {
+    "interval_utc": "20261213000000",
+    "md5": "08a3ed435731eda96e4ecf29b42f3f90",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213000000.export.CSV.zip",
+    "compressed_bytes": 60444
+  },
+  {
+    "interval_utc": "20261213001500",
+    "md5": "4d5c19e3747ee4329c306b3001699db7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213001500.export.CSV.zip",
+    "compressed_bytes": 40121
+  },
+  {
+    "interval_utc": "20261213003000",
+    "md5": "30554e4bde3fc01c06007234f125fe73",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213003000.export.CSV.zip",
+    "compressed_bytes": 36393
+  },
+  {
+    "interval_utc": "20261213004500",
+    "md5": "59b11464c77dade913e82332d095ef12",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213004500.export.CSV.zip",
+    "compressed_bytes": 47722
+  },
+  {
+    "interval_utc": "20261213010000",
+    "md5": "7147442ea4a04270fb879b4987760cdf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213010000.export.CSV.zip",
+    "compressed_bytes": 30258
+  },
+  {
+    "interval_utc": "20261213011500",
+    "md5": "f41de63132ab62a05a5778326bbfc533",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213011500.export.CSV.zip",
+    "compressed_bytes": 25478
+  },
+  {
+    "interval_utc": "20261213013000",
+    "md5": "409f999e0485db9c83789754b83144af",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213013000.export.CSV.zip",
+    "compressed_bytes": 34019
+  },
+  {
+    "interval_utc": "20261213014500",
+    "md5": "b8c5325f5d0b219fda6c499cf674e69d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213014500.export.CSV.zip",
+    "compressed_bytes": 37573
+  },
+  {
+    "interval_utc": "20261213020000",
+    "md5": "afd0dbaa9fae8f08f6c4dd2ad6394a81",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213020000.export.CSV.zip",
+    "compressed_bytes": 29248
+  },
+  {
+    "interval_utc": "20261213021500",
+    "md5": "cf7cebc29546aca62f0852c7c5577cbd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213021500.export.CSV.zip",
+    "compressed_bytes": 30630
+  },
+  {
+    "interval_utc": "20261213023000",
+    "md5": "8b8c9017aabac6bd08e105984ef01e23",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213023000.export.CSV.zip",
+    "compressed_bytes": 38075
+  },
+  {
+    "interval_utc": "20261213024500",
+    "md5": "a18be5cd3481328e6e3ee223a415c16a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213024500.export.CSV.zip",
+    "compressed_bytes": 15082
+  },
+  {
+    "interval_utc": "20261213030000",
+    "md5": "066c61555ac73ae1027506787144d4b8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213030000.export.CSV.zip",
+    "compressed_bytes": 40296
+  },
+  {
+    "interval_utc": "20261213031500",
+    "md5": "faeec6651d261258e93b05c4e00b8d6f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213031500.export.CSV.zip",
+    "compressed_bytes": 25347
+  },
+  {
+    "interval_utc": "20261213033000",
+    "md5": "1163afb777d644999240d1776e095c12",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213033000.export.CSV.zip",
+    "compressed_bytes": 13791
+  },
+  {
+    "interval_utc": "20261213034500",
+    "md5": "55517d4923c4fd2f1426ab9cd3156713",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213034500.export.CSV.zip",
+    "compressed_bytes": 32604
+  },
+  {
+    "interval_utc": "20261213040000",
+    "md5": "417857accfb4bce422bc0f64f9a0284b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213040000.export.CSV.zip",
+    "compressed_bytes": 45557
+  },
+  {
+    "interval_utc": "20261213041500",
+    "md5": "76e18188381704307e169fa3459af781",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213041500.export.CSV.zip",
+    "compressed_bytes": 20222
+  },
+  {
+    "interval_utc": "20261213043000",
+    "md5": "93ba0d55a6bf21a3856350fba7448639",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213043000.export.CSV.zip",
+    "compressed_bytes": 19521
+  },
+  {
+    "interval_utc": "20261213044500",
+    "md5": "205f6503ce6166c307af9c69a8d036ee",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213044500.export.CSV.zip",
+    "compressed_bytes": 23170
+  },
+  {
+    "interval_utc": "20261213050000",
+    "md5": "df67b20939d701067116bf8b817c3edb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213050000.export.CSV.zip",
+    "compressed_bytes": 34158
+  },
+  {
+    "interval_utc": "20261213051500",
+    "md5": "9c3c93494962c7b8b5e9984a7a71f34c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213051500.export.CSV.zip",
+    "compressed_bytes": 35587
+  },
+  {
+    "interval_utc": "20261213053000",
+    "md5": "ef6eb7b60b1efd5506812587ce8ebd5f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213053000.export.CSV.zip",
+    "compressed_bytes": 30123
+  },
+  {
+    "interval_utc": "20261213054500",
+    "md5": "b582d687f27fdfe482f6fcce1adf9266",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213054500.export.CSV.zip",
+    "compressed_bytes": 16503
+  },
+  {
+    "interval_utc": "20261213060000",
+    "md5": "9f8154dab5d484f374657f732b4d7af4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213060000.export.CSV.zip",
+    "compressed_bytes": 35091
+  },
+  {
+    "interval_utc": "20261213061500",
+    "md5": "60bedb642b5d5fb306440b3016395762",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213061500.export.CSV.zip",
+    "compressed_bytes": 55787
+  },
+  {
+    "interval_utc": "20261213063000",
+    "md5": "5e14663cd40e5460940902b27ae01452",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213063000.export.CSV.zip",
+    "compressed_bytes": 37177
+  },
+  {
+    "interval_utc": "20261213064500",
+    "md5": "1ccc27140b8b310d49b4ed131d37e929",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213064500.export.CSV.zip",
+    "compressed_bytes": 34555
+  },
+  {
+    "interval_utc": "20261213070000",
+    "md5": "0e90804395ef87f89ed3a0ec04b30baf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213070000.export.CSV.zip",
+    "compressed_bytes": 22869
+  },
+  {
+    "interval_utc": "20261213071500",
+    "md5": "13b508ccb5c31266b04b46c1909eafa2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213071500.export.CSV.zip",
+    "compressed_bytes": 36033
+  },
+  {
+    "interval_utc": "20261213073000",
+    "md5": "d52cae1fbb9fe67830aa157b9d1540c1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213073000.export.CSV.zip",
+    "compressed_bytes": 21204
+  },
+  {
+    "interval_utc": "20261213074500",
+    "md5": "0f8f9f9a8098099fa560d59710d78365",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213074500.export.CSV.zip",
+    "compressed_bytes": 30782
+  },
+  {
+    "interval_utc": "20261213080000",
+    "md5": "5336edb4934923d37770e46210ae2d72",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213080000.export.CSV.zip",
+    "compressed_bytes": 23434
+  },
+  {
+    "interval_utc": "20261213081500",
+    "md5": "3016c9949881e6ced95d0723bbd15e8f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213081500.export.CSV.zip",
+    "compressed_bytes": 48735
+  },
+  {
+    "interval_utc": "20261213083000",
+    "md5": "01cd6511a1654e09540942fa80ee3f46",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213083000.export.CSV.zip",
+    "compressed_bytes": 41749
+  },
+  {
+    "interval_utc": "20261213084500",
+    "md5": "885ac2153fe6b61e546403b1f46e36a5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213084500.export.CSV.zip",
+    "compressed_bytes": 26701
+  },
+  {
+    "interval_utc": "20261213090000",
+    "md5": "ba93e7f9d177d9477964ae5eda114f60",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213090000.export.CSV.zip",
+    "compressed_bytes": 29392
+  },
+  {
+    "interval_utc": "20261213091500",
+    "md5": "502f4d1f8d95a393fdf7be35ec62e974",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213091500.export.CSV.zip",
+    "compressed_bytes": 35166
+  },
+  {
+    "interval_utc": "20261213093000",
+    "md5": "5d731cb3b7350d7998690479bf315799",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213093000.export.CSV.zip",
+    "compressed_bytes": 23276
+  },
+  {
+    "interval_utc": "20261213094500",
+    "md5": "fced34672a95278885311fcfdb9f22a2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213094500.export.CSV.zip",
+    "compressed_bytes": 27806
+  },
+  {
+    "interval_utc": "20261213100000",
+    "md5": "d9e959fcdd588600190c740630cf0d52",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213100000.export.CSV.zip",
+    "compressed_bytes": 51787
+  },
+  {
+    "interval_utc": "20261213101500",
+    "md5": "85f54ba1ff1bd57becf8b980ef80c76e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213101500.export.CSV.zip",
+    "compressed_bytes": 30210
+  },
+  {
+    "interval_utc": "20261213103000",
+    "md5": "6fde97e2a39d92bcb77db5c28c6efacb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213103000.export.CSV.zip",
+    "compressed_bytes": 37581
+  },
+  {
+    "interval_utc": "20261213104500",
+    "md5": "904447d6923333060c67d97966cb6b1c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213104500.export.CSV.zip",
+    "compressed_bytes": 10255
+  },
+  {
+    "interval_utc": "20261213110000",
+    "md5": "e2b32cf092858e32e72e71334a083b7d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213110000.export.CSV.zip",
+    "compressed_bytes": 36876
+  },
+  {
+    "interval_utc": "20261213111500",
+    "md5": "564c417fc53b168685f0ab7cf51057f0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213111500.export.CSV.zip",
+    "compressed_bytes": 41129
+  },
+  {
+    "interval_utc": "20261213113000",
+    "md5": "d14d6114e1abe480dca5493b01d5d11c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213113000.export.CSV.zip",
+    "compressed_bytes": 48747
+  },
+  {
+    "interval_utc": "20261213114500",
+    "md5": "58508053e23941f87a46f5db83f9dc82",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213114500.export.CSV.zip",
+    "compressed_bytes": 60927
+  },
+  {
+    "interval_utc": "20261213120000",
+    "md5": "0878666679fdf5aacacb80bbfb0ce786",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213120000.export.CSV.zip",
+    "compressed_bytes": 51170
+  },
+  {
+    "interval_utc": "20261213121500",
+    "md5": "e27c3c2e5bfe38e40b825572e57aaba1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213121500.export.CSV.zip",
+    "compressed_bytes": 31249
+  },
+  {
+    "interval_utc": "20261213123000",
+    "md5": "a414b542d1f7bebc1d056ae157dae832",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213123000.export.CSV.zip",
+    "compressed_bytes": 30001
+  },
+  {
+    "interval_utc": "20261213124500",
+    "md5": "a3bdb2fc541c33757568133ea993530b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213124500.export.CSV.zip",
+    "compressed_bytes": 49408
+  },
+  {
+    "interval_utc": "20261213130000",
+    "md5": "bd7737f5defabb43f5f0f4e12c67ed5d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213130000.export.CSV.zip",
+    "compressed_bytes": 38087
+  },
+  {
+    "interval_utc": "20261213131500",
+    "md5": "8650362358a7259994d7f67939b79627",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213131500.export.CSV.zip",
+    "compressed_bytes": 30138
+  },
+  {
+    "interval_utc": "20261213133000",
+    "md5": "d6f1ddcf2ea4ed85a365a0c1c330205a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213133000.export.CSV.zip",
+    "compressed_bytes": 31710
+  },
+  {
+    "interval_utc": "20261213134500",
+    "md5": "fdbc6d334eec557978653ec1fb6ed081",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213134500.export.CSV.zip",
+    "compressed_bytes": 55911
+  },
+  {
+    "interval_utc": "20261213140000",
+    "md5": "64460950022869b27947ca82a68b487f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213140000.export.CSV.zip",
+    "compressed_bytes": 41817
+  },
+  {
+    "interval_utc": "20261213141500",
+    "md5": "eceadc3367296960c8822e7efe12d197",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213141500.export.CSV.zip",
+    "compressed_bytes": 40083
+  },
+  {
+    "interval_utc": "20261213143000",
+    "md5": "f9438ff668c4fdc502358bdca9e046e4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213143000.export.CSV.zip",
+    "compressed_bytes": 46562
+  },
+  {
+    "interval_utc": "20261213144500",
+    "md5": "043b2249bd23a3a1d9ad541dd7536585",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213144500.export.CSV.zip",
+    "compressed_bytes": 44985
+  },
+  {
+    "interval_utc": "20261213150000",
+    "md5": "3687afae365b89f967e5424c47b3845d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213150000.export.CSV.zip",
+    "compressed_bytes": 47784
+  },
+  {
+    "interval_utc": "20261213151500",
+    "md5": "0a391d33e07e879f1662b96c784080c6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213151500.export.CSV.zip",
+    "compressed_bytes": 41039
+  },
+  {
+    "interval_utc": "20261213153000",
+    "md5": "309a05acffc88146139c92217c3cf632",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213153000.export.CSV.zip",
+    "compressed_bytes": 36276
+  },
+  {
+    "interval_utc": "20261213154500",
+    "md5": "8a6a7249084e1b9cb79a057242f7e028",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213154500.export.CSV.zip",
+    "compressed_bytes": 44080
+  },
+  {
+    "interval_utc": "20261213160000",
+    "md5": "e6915627c085758ad609fee3fe8c333a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213160000.export.CSV.zip",
+    "compressed_bytes": 68785
+  },
+  {
+    "interval_utc": "20261213161500",
+    "md5": "09e070e34e9b1451f323250c6dd1b5ef",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213161500.export.CSV.zip",
+    "compressed_bytes": 46423
+  },
+  {
+    "interval_utc": "20261213163000",
+    "md5": "6e4bccfc9d438778c34946d3acd00165",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213163000.export.CSV.zip",
+    "compressed_bytes": 38686
+  },
+  {
+    "interval_utc": "20261213164500",
+    "md5": "82c8503fa55f49beb74d281dcea1c633",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213164500.export.CSV.zip",
+    "compressed_bytes": 34324
+  },
+  {
+    "interval_utc": "20261213170000",
+    "md5": "620fdf135a18944e6940d046dbf8414d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213170000.export.CSV.zip",
+    "compressed_bytes": 34809
+  },
+  {
+    "interval_utc": "20261213171500",
+    "md5": "30332556018e2d75c9696df0d7648f75",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213171500.export.CSV.zip",
+    "compressed_bytes": 36738
+  },
+  {
+    "interval_utc": "20261213173000",
+    "md5": "ae2dbda6ae235c883861425d2d390450",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213173000.export.CSV.zip",
+    "compressed_bytes": 44610
+  },
+  {
+    "interval_utc": "20261213174500",
+    "md5": "7a4cb16a277e024cac984e7846994dab",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213174500.export.CSV.zip",
+    "compressed_bytes": 42894
+  },
+  {
+    "interval_utc": "20261213180000",
+    "md5": "e0178d7d100df46510b0b0b9d9ca1097",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213180000.export.CSV.zip",
+    "compressed_bytes": 53571
+  },
+  {
+    "interval_utc": "20261213181500",
+    "md5": "ad59b7acd80faa643adcd58a5e64fdcd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213181500.export.CSV.zip",
+    "compressed_bytes": 41186
+  },
+  {
+    "interval_utc": "20261213183000",
+    "md5": "512e85940f08e46c36bfed6e28818ca3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213183000.export.CSV.zip",
+    "compressed_bytes": 44952
+  },
+  {
+    "interval_utc": "20261213184500",
+    "md5": "9b37553b9567b0753f9d40b1bdc7d09f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213184500.export.CSV.zip",
+    "compressed_bytes": 34919
+  },
+  {
+    "interval_utc": "20261213190000",
+    "md5": "e077aa65fd89519e4e07289d23b2f57e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213190000.export.CSV.zip",
+    "compressed_bytes": 53038
+  },
+  {
+    "interval_utc": "20261213191500",
+    "md5": "4f478f48aa93eab23d58ae58ce443dcb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213191500.export.CSV.zip",
+    "compressed_bytes": 52012
+  },
+  {
+    "interval_utc": "20261213193000",
+    "md5": "35bc4bb78c9243a6b3778db42df05d80",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213193000.export.CSV.zip",
+    "compressed_bytes": 34245
+  },
+  {
+    "interval_utc": "20261213194500",
+    "md5": "1d621b27037d077a2b6608fbc3a623f9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213194500.export.CSV.zip",
+    "compressed_bytes": 48317
+  },
+  {
+    "interval_utc": "20261213200000",
+    "md5": "8f02e20b1b17ecd816a7ac1505a91ef4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213200000.export.CSV.zip",
+    "compressed_bytes": 45246
+  },
+  {
+    "interval_utc": "20261213201500",
+    "md5": "fd7093f17b805094ff79c4297ed6e206",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213201500.export.CSV.zip",
+    "compressed_bytes": 30080
+  },
+  {
+    "interval_utc": "20261213203000",
+    "md5": "93235d21a26afd6454c79db5cf0df3fe",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213203000.export.CSV.zip",
+    "compressed_bytes": 47497
+  },
+  {
+    "interval_utc": "20261213204500",
+    "md5": "b5337eb1ec5cde16b2bb2b13d6fa7f92",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213204500.export.CSV.zip",
+    "compressed_bytes": 43962
+  },
+  {
+    "interval_utc": "20261213210000",
+    "md5": "bc5c83b4acad6c13b5fb8bfa47fef35b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213210000.export.CSV.zip",
+    "compressed_bytes": 47905
+  },
+  {
+    "interval_utc": "20261213211500",
+    "md5": "a61dff9d06c37c2080e7262b86cce102",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213211500.export.CSV.zip",
+    "compressed_bytes": 45497
+  },
+  {
+    "interval_utc": "20261213213000",
+    "md5": "8e308c9532d14e633a18530a310db05d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213213000.export.CSV.zip",
+    "compressed_bytes": 39825
+  },
+  {
+    "interval_utc": "20261213214500",
+    "md5": "b40d1f81b1b00a0a109b24cb75dcfc95",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213214500.export.CSV.zip",
+    "compressed_bytes": 32400
+  },
+  {
+    "interval_utc": "20261213220000",
+    "md5": "b077b48463bbe184655b0af3e1f42493",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213220000.export.CSV.zip",
+    "compressed_bytes": 32639
+  },
+  {
+    "interval_utc": "20261213221500",
+    "md5": "297e0543f94958c147ab9328cac5f38c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213221500.export.CSV.zip",
+    "compressed_bytes": 37424
+  },
+  {
+    "interval_utc": "20261213223000",
+    "md5": "7e57c40b5c7a3f636ce382a990a87aaf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213223000.export.CSV.zip",
+    "compressed_bytes": 48517
+  },
+  {
+    "interval_utc": "20261213224500",
+    "md5": "561c15f8ef60d4b98e40c102ce445f8f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213224500.export.CSV.zip",
+    "compressed_bytes": 29271
+  },
+  {
+    "interval_utc": "20261213230000",
+    "md5": "313c89b71d93ddc256e8770d4c287c98",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213230000.export.CSV.zip",
+    "compressed_bytes": 28608
+  },
+  {
+    "interval_utc": "20261213231500",
+    "md5": "476b62a4e90342381cd362fc961fcadc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213231500.export.CSV.zip",
+    "compressed_bytes": 23312
+  },
+  {
+    "interval_utc": "20261213233000",
+    "md5": "5b906cd200edc9fd957d39dfab14d513",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213233000.export.CSV.zip",
+    "compressed_bytes": 27344
+  },
+  {
+    "interval_utc": "20261213234500",
+    "md5": "fac7245b6a928c1caf3d0dd370ea12ca",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261213234500.export.CSV.zip",
+    "compressed_bytes": 23427
+  },
+  {
+    "interval_utc": "20261214000000",
+    "md5": "072af880f02110ffa20ffdf7ad708408",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214000000.export.CSV.zip",
+    "compressed_bytes": 68789
+  },
+  {
+    "interval_utc": "20261214001500",
+    "md5": "dc5dc3e82a64685ed5578ab3e8111c8a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214001500.export.CSV.zip",
+    "compressed_bytes": 49528
+  },
+  {
+    "interval_utc": "20261214003000",
+    "md5": "7bd377d8866c1c1592b08fb2e3abc495",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214003000.export.CSV.zip",
+    "compressed_bytes": 50423
+  },
+  {
+    "interval_utc": "20261214004500",
+    "md5": "df526bc503fab3e0680e759cf83eec08",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214004500.export.CSV.zip",
+    "compressed_bytes": 64148
+  },
+  {
+    "interval_utc": "20261214010000",
+    "md5": "e2ac2a9919f4cb038caf8b9e73253da2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214010000.export.CSV.zip",
+    "compressed_bytes": 34738
+  },
+  {
+    "interval_utc": "20261214011500",
+    "md5": "927a00ad56bb765651132d7ae04e48c1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214011500.export.CSV.zip",
+    "compressed_bytes": 36814
+  },
+  {
+    "interval_utc": "20261214013000",
+    "md5": "bc5be8c3412e7636019c30b99a0ef808",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214013000.export.CSV.zip",
+    "compressed_bytes": 45491
+  },
+  {
+    "interval_utc": "20261214014500",
+    "md5": "773a9a1794d1f37b12d7ec614d3ce3c9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214014500.export.CSV.zip",
+    "compressed_bytes": 46022
+  },
+  {
+    "interval_utc": "20261214020000",
+    "md5": "e8e73bd68a843745023c533420474594",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214020000.export.CSV.zip",
+    "compressed_bytes": 26805
+  },
+  {
+    "interval_utc": "20261214021500",
+    "md5": "c217a55fc19fc316a9bc4c7ab0e69344",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214021500.export.CSV.zip",
+    "compressed_bytes": 50373
+  },
+  {
+    "interval_utc": "20261214023000",
+    "md5": "742b9edb9ebc6ea60094876d2ee1b7ac",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214023000.export.CSV.zip",
+    "compressed_bytes": 44607
+  },
+  {
+    "interval_utc": "20261214024500",
+    "md5": "e8ff49429d1e51faaaa6247b5881ff83",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214024500.export.CSV.zip",
+    "compressed_bytes": 32364
+  },
+  {
+    "interval_utc": "20261214030000",
+    "md5": "d423edb391224fdbef70825ec4c8662c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214030000.export.CSV.zip",
+    "compressed_bytes": 41489
+  },
+  {
+    "interval_utc": "20261214031500",
+    "md5": "c2800de74e7fa155e3441109849737fc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214031500.export.CSV.zip",
+    "compressed_bytes": 40510
+  },
+  {
+    "interval_utc": "20261214033000",
+    "md5": "304d956e50ccef0df4bc3709e7adf120",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214033000.export.CSV.zip",
+    "compressed_bytes": 25265
+  },
+  {
+    "interval_utc": "20261214034500",
+    "md5": "a88a0f8cb344587b72ccaffc3b10b5a8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214034500.export.CSV.zip",
+    "compressed_bytes": 55481
+  },
+  {
+    "interval_utc": "20261214040000",
+    "md5": "45b3ceee9ada33da28edfb3d74ec69a4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214040000.export.CSV.zip",
+    "compressed_bytes": 41102
+  },
+  {
+    "interval_utc": "20261214041500",
+    "md5": "43b920dc5d580b9f31a1d96a04a45569",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214041500.export.CSV.zip",
+    "compressed_bytes": 33576
+  },
+  {
+    "interval_utc": "20261214043000",
+    "md5": "221f6aadf9869fcb96a7592945ceeff3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214043000.export.CSV.zip",
+    "compressed_bytes": 37526
+  },
+  {
+    "interval_utc": "20261214044500",
+    "md5": "17792a50c6e285b79b94799fc7076f03",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214044500.export.CSV.zip",
+    "compressed_bytes": 37798
+  },
+  {
+    "interval_utc": "20261214050000",
+    "md5": "0ad8c8a6415c2c93d8346a90bbcb96d7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214050000.export.CSV.zip",
+    "compressed_bytes": 39984
+  },
+  {
+    "interval_utc": "20261214051500",
+    "md5": "3f47d1e12c209074a628b189053f333f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214051500.export.CSV.zip",
+    "compressed_bytes": 40785
+  },
+  {
+    "interval_utc": "20261214053000",
+    "md5": "0de9f33623cbcd5ec96cc069db7f81a5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214053000.export.CSV.zip",
+    "compressed_bytes": 64245
+  },
+  {
+    "interval_utc": "20261214054500",
+    "md5": "d4e297655e6cc739e2f6cccb70c29e82",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214054500.export.CSV.zip",
+    "compressed_bytes": 48594
+  },
+  {
+    "interval_utc": "20261214060000",
+    "md5": "f8d5659c6ce35918a9490059f48722fb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214060000.export.CSV.zip",
+    "compressed_bytes": 55796
+  },
+  {
+    "interval_utc": "20261214061500",
+    "md5": "1aafe0970b0bdd41804745cb714c5a1a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214061500.export.CSV.zip",
+    "compressed_bytes": 44840
+  },
+  {
+    "interval_utc": "20261214063000",
+    "md5": "3fd80f6693da12d579f8d36915b239a8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214063000.export.CSV.zip",
+    "compressed_bytes": 60264
+  },
+  {
+    "interval_utc": "20261214064500",
+    "md5": "46a8f367bd36b5a3caffb5aa2dc29aee",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214064500.export.CSV.zip",
+    "compressed_bytes": 45497
+  },
+  {
+    "interval_utc": "20261214070000",
+    "md5": "c8a5008ccb2ff11afddd49ab47c31088",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214070000.export.CSV.zip",
+    "compressed_bytes": 56527
+  },
+  {
+    "interval_utc": "20261214071500",
+    "md5": "b06c074e01974b5047865172ca9c8fa5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214071500.export.CSV.zip",
+    "compressed_bytes": 90278
+  },
+  {
+    "interval_utc": "20261214073000",
+    "md5": "b4f0ae0f04bcd2d688d2322e3aaccf5b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214073000.export.CSV.zip",
+    "compressed_bytes": 39314
+  },
+  {
+    "interval_utc": "20261214074500",
+    "md5": "342687d14cb4efe105680e5bd891f8d2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214074500.export.CSV.zip",
+    "compressed_bytes": 60005
+  },
+  {
+    "interval_utc": "20261214080000",
+    "md5": "80b3912ce8478da1768686e36ab9714a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214080000.export.CSV.zip",
+    "compressed_bytes": 52528
+  },
+  {
+    "interval_utc": "20261214081500",
+    "md5": "9f4f89b2fa612dd50389b3c8e64d025a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214081500.export.CSV.zip",
+    "compressed_bytes": 75838
+  },
+  {
+    "interval_utc": "20261214083000",
+    "md5": "98bc7350b3ef0d3b101407d5221779cc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214083000.export.CSV.zip",
+    "compressed_bytes": 50314
+  },
+  {
+    "interval_utc": "20261214084500",
+    "md5": "d00182763547fb3fbd0ec04b298bef6b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214084500.export.CSV.zip",
+    "compressed_bytes": 52564
+  },
+  {
+    "interval_utc": "20261214090000",
+    "md5": "8409a83504234f0df450975c04e93ded",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214090000.export.CSV.zip",
+    "compressed_bytes": 44915
+  },
+  {
+    "interval_utc": "20261214091500",
+    "md5": "d7c1f9b95cf249c1d778459a020b7506",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214091500.export.CSV.zip",
+    "compressed_bytes": 72066
+  },
+  {
+    "interval_utc": "20261214093000",
+    "md5": "e2b10f89d6edcf73c0f8ce229a12289a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214093000.export.CSV.zip",
+    "compressed_bytes": 59173
+  },
+  {
+    "interval_utc": "20261214094500",
+    "md5": "3f80ec8a563f252623288579a1102945",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214094500.export.CSV.zip",
+    "compressed_bytes": 49498
+  },
+  {
+    "interval_utc": "20261214100000",
+    "md5": "1057f72e7dce05cbb2f3c999795550e9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214100000.export.CSV.zip",
+    "compressed_bytes": 78150
+  },
+  {
+    "interval_utc": "20261214101500",
+    "md5": "c8384846565b9cda640b9b4178290b1b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214101500.export.CSV.zip",
+    "compressed_bytes": 53703
+  },
+  {
+    "interval_utc": "20261214103000",
+    "md5": "74163b13112d16f94b8ae3a52ff2a8e7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214103000.export.CSV.zip",
+    "compressed_bytes": 59378
+  },
+  {
+    "interval_utc": "20261214104500",
+    "md5": "6ca750b3dc745cf90f487fd2096daec7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214104500.export.CSV.zip",
+    "compressed_bytes": 77897
+  },
+  {
+    "interval_utc": "20261214110000",
+    "md5": "677d610ff9751967180b0d72601a3c51",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214110000.export.CSV.zip",
+    "compressed_bytes": 77684
+  },
+  {
+    "interval_utc": "20261214111500",
+    "md5": "e5188dd727854c0d8ab443b18d11a594",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214111500.export.CSV.zip",
+    "compressed_bytes": 95256
+  },
+  {
+    "interval_utc": "20261214113000",
+    "md5": "abedd3ba2bce2f843e4a3ef047e9870b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214113000.export.CSV.zip",
+    "compressed_bytes": 80375
+  },
+  {
+    "interval_utc": "20261214114500",
+    "md5": "82ee1774cb01ba428bf3b189b6901499",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214114500.export.CSV.zip",
+    "compressed_bytes": 43620
+  },
+  {
+    "interval_utc": "20261214120000",
+    "md5": "926b2e14a8cf2bb38d953691dedb9bb3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214120000.export.CSV.zip",
+    "compressed_bytes": 65925
+  },
+  {
+    "interval_utc": "20261214121500",
+    "md5": "2e4933dadc217a07e1d8ae17b6ee29b7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214121500.export.CSV.zip",
+    "compressed_bytes": 76841
+  },
+  {
+    "interval_utc": "20261214123000",
+    "md5": "0c079ea92fbbcd70796bfd1d7fda92c0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214123000.export.CSV.zip",
+    "compressed_bytes": 45805
+  },
+  {
+    "interval_utc": "20261214124500",
+    "md5": "1831ac2ccf7ed3a49199c5b83603c13c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214124500.export.CSV.zip",
+    "compressed_bytes": 99086
+  },
+  {
+    "interval_utc": "20261214130000",
+    "md5": "10dd8e383e917f4a63db344c0dc6cf87",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214130000.export.CSV.zip",
+    "compressed_bytes": 78059
+  },
+  {
+    "interval_utc": "20261214131500",
+    "md5": "5192f130afc5b40605fa7c95e0182563",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214131500.export.CSV.zip",
+    "compressed_bytes": 70053
+  },
+  {
+    "interval_utc": "20261214133000",
+    "md5": "a12bb9e57900afab35f9a3b0fb7e818b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214133000.export.CSV.zip",
+    "compressed_bytes": 87973
+  },
+  {
+    "interval_utc": "20261214134500",
+    "md5": "cb46effd4cce7e45d09ca0b18c00975e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214134500.export.CSV.zip",
+    "compressed_bytes": 91820
+  },
+  {
+    "interval_utc": "20261214140000",
+    "md5": "caa7da22752dc7bf52a33af6a695f7c9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214140000.export.CSV.zip",
+    "compressed_bytes": 73629
+  },
+  {
+    "interval_utc": "20261214141500",
+    "md5": "76e310ea00bf566322672e9478589932",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214141500.export.CSV.zip",
+    "compressed_bytes": 81643
+  },
+  {
+    "interval_utc": "20261214143000",
+    "md5": "52709fcbd3cb78d2166855e55899ef31",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214143000.export.CSV.zip",
+    "compressed_bytes": 88627
+  },
+  {
+    "interval_utc": "20261214144500",
+    "md5": "50b094e56eca0c1f1a531b3542744770",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214144500.export.CSV.zip",
+    "compressed_bytes": 87202
+  },
+  {
+    "interval_utc": "20261214150000",
+    "md5": "21acc3913ddf7d21cab6db4b0cdd7f4b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214150000.export.CSV.zip",
+    "compressed_bytes": 82958
+  },
+  {
+    "interval_utc": "20261214151500",
+    "md5": "ed4184c1eefe7932ab1add9e6b2653bc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214151500.export.CSV.zip",
+    "compressed_bytes": 84310
+  },
+  {
+    "interval_utc": "20261214153000",
+    "md5": "64026927007487ad5457a4c6cefcaca1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214153000.export.CSV.zip",
+    "compressed_bytes": 104590
+  },
+  {
+    "interval_utc": "20261214154500",
+    "md5": "ee0e9f7462fa36ab0e0fb58ba56be995",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214154500.export.CSV.zip",
+    "compressed_bytes": 83376
+  },
+  {
+    "interval_utc": "20261214160000",
+    "md5": "efa1d430d7d631735c5c37a010ea5fd5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214160000.export.CSV.zip",
+    "compressed_bytes": 80115
+  },
+  {
+    "interval_utc": "20261214161500",
+    "md5": "8ccbbc2166999172b812896618736d11",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214161500.export.CSV.zip",
+    "compressed_bytes": 65852
+  },
+  {
+    "interval_utc": "20261214163000",
+    "md5": "ca624b75e4e6cf8335303fb6f37df2f0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214163000.export.CSV.zip",
+    "compressed_bytes": 92189
+  },
+  {
+    "interval_utc": "20261214164500",
+    "md5": "a46f2a6671e9093cf2a97737d5a87615",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214164500.export.CSV.zip",
+    "compressed_bytes": 73723
+  },
+  {
+    "interval_utc": "20261214170000",
+    "md5": "f53bb6d6a8500de05099ed872dc15790",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214170000.export.CSV.zip",
+    "compressed_bytes": 82738
+  },
+  {
+    "interval_utc": "20261214171500",
+    "md5": "cd1ad62396fdb484c546ed45564fd4c2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214171500.export.CSV.zip",
+    "compressed_bytes": 75991
+  },
+  {
+    "interval_utc": "20261214173000",
+    "md5": "09088f438d5f20280c4f26e185362f41",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214173000.export.CSV.zip",
+    "compressed_bytes": 104535
+  },
+  {
+    "interval_utc": "20261214174500",
+    "md5": "da6ad7f6ba02ebd90b85fbbbbd3a2996",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214174500.export.CSV.zip",
+    "compressed_bytes": 81365
+  },
+  {
+    "interval_utc": "20261214180000",
+    "md5": "7658b2bdf0d8570321afffd1768f1ae0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214180000.export.CSV.zip",
+    "compressed_bytes": 103407
+  },
+  {
+    "interval_utc": "20261214181500",
+    "md5": "7643422effd2b470e7d2f7c6f42bc654",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214181500.export.CSV.zip",
+    "compressed_bytes": 81746
+  },
+  {
+    "interval_utc": "20261214183000",
+    "md5": "f617f563789ea3cf9f106c6db97f9cfd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214183000.export.CSV.zip",
+    "compressed_bytes": 107984
+  },
+  {
+    "interval_utc": "20261214184500",
+    "md5": "6d193762de70261d9a7c687ff38caa16",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214184500.export.CSV.zip",
+    "compressed_bytes": 73113
+  },
+  {
+    "interval_utc": "20261214190000",
+    "md5": "b08b1bfc29e8c204a38a556df19b302e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214190000.export.CSV.zip",
+    "compressed_bytes": 104666
+  },
+  {
+    "interval_utc": "20261214191500",
+    "md5": "df840be612c9f3580a13bebace182415",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214191500.export.CSV.zip",
+    "compressed_bytes": 77521
+  },
+  {
+    "interval_utc": "20261214193000",
+    "md5": "ee92e4fde22c839aff6d701eb7aa4305",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214193000.export.CSV.zip",
+    "compressed_bytes": 88087
+  },
+  {
+    "interval_utc": "20261214194500",
+    "md5": "bf914e1f69a0bfd5d7f50ea900de8f26",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214194500.export.CSV.zip",
+    "compressed_bytes": 78763
+  },
+  {
+    "interval_utc": "20261214200000",
+    "md5": "a9172dbb352e13e507c792aa9df0f149",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214200000.export.CSV.zip",
+    "compressed_bytes": 65460
+  },
+  {
+    "interval_utc": "20261214201500",
+    "md5": "7c6b9b51256ea8ee63cd304439b14390",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214201500.export.CSV.zip",
+    "compressed_bytes": 75351
+  },
+  {
+    "interval_utc": "20261214203000",
+    "md5": "9dfeb3f2764b1d46b782a6d964306153",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214203000.export.CSV.zip",
+    "compressed_bytes": 71898
+  },
+  {
+    "interval_utc": "20261214204500",
+    "md5": "1de79b4d70933932da13c7ad1228800d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214204500.export.CSV.zip",
+    "compressed_bytes": 75861
+  },
+  {
+    "interval_utc": "20261214210000",
+    "md5": "b55c08c2c60ed7b01c3c8bb332edd7fe",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214210000.export.CSV.zip",
+    "compressed_bytes": 91677
+  },
+  {
+    "interval_utc": "20261214211500",
+    "md5": "d00754d859b726913f0337e05753253f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214211500.export.CSV.zip",
+    "compressed_bytes": 68701
+  },
+  {
+    "interval_utc": "20261214213000",
+    "md5": "305b4be5c2e3d829bdbf3e5c752bb4c2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214213000.export.CSV.zip",
+    "compressed_bytes": 66036
+  },
+  {
+    "interval_utc": "20261214214500",
+    "md5": "62d436e7db881f0ff50b5df0c6d14961",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214214500.export.CSV.zip",
+    "compressed_bytes": 74994
+  },
+  {
+    "interval_utc": "20261214220000",
+    "md5": "6ff3fb16d6432b092ced6f4ed6f3f03f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214220000.export.CSV.zip",
+    "compressed_bytes": 87778
+  },
+  {
+    "interval_utc": "20261214221500",
+    "md5": "d460d9af0907b649f73c4a7645208d92",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214221500.export.CSV.zip",
+    "compressed_bytes": 66087
+  },
+  {
+    "interval_utc": "20261214223000",
+    "md5": "803637ebcb31352efa2c114cf62f9fec",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214223000.export.CSV.zip",
+    "compressed_bytes": 91134
+  },
+  {
+    "interval_utc": "20261214224500",
+    "md5": "630cff73bc3243ca08afb9f14731439d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214224500.export.CSV.zip",
+    "compressed_bytes": 62644
+  },
+  {
+    "interval_utc": "20261214230000",
+    "md5": "52e8b59d202bab97ccb3ed61efd730e5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214230000.export.CSV.zip",
+    "compressed_bytes": 68926
+  },
+  {
+    "interval_utc": "20261214231500",
+    "md5": "eedfc185d23007e0b3c91f8eeccb1372",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214231500.export.CSV.zip",
+    "compressed_bytes": 60331
+  },
+  {
+    "interval_utc": "20261214233000",
+    "md5": "ea6ae5756619c23554f27338005d36b7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214233000.export.CSV.zip",
+    "compressed_bytes": 62315
+  },
+  {
+    "interval_utc": "20261214234500",
+    "md5": "a46ef4907a58c157fe711e9cc5016c1a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261214234500.export.CSV.zip",
+    "compressed_bytes": 69999
+  },
+  {
+    "interval_utc": "20261215000000",
+    "md5": "d4dc869bdea0f0e880475b929e13f0b7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215000000.export.CSV.zip",
+    "compressed_bytes": 98354
+  },
+  {
+    "interval_utc": "20261215001500",
+    "md5": "3107e9556ef33525f4b577e413d36c11",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215001500.export.CSV.zip",
+    "compressed_bytes": 123906
+  },
+  {
+    "interval_utc": "20261215003000",
+    "md5": "521fce4105a118da81782e67e25fb31c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215003000.export.CSV.zip",
+    "compressed_bytes": 97831
+  },
+  {
+    "interval_utc": "20261215004500",
+    "md5": "e31c6dbdfd47b8b026b67b5afa71d5fa",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215004500.export.CSV.zip",
+    "compressed_bytes": 103467
+  },
+  {
+    "interval_utc": "20261215010000",
+    "md5": "3d1e4db5b04e599edab716746470428d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215010000.export.CSV.zip",
+    "compressed_bytes": 83184
+  },
+  {
+    "interval_utc": "20261215011500",
+    "md5": "6b9231e022e9c4799de0b129c45a0e94",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215011500.export.CSV.zip",
+    "compressed_bytes": 67971
+  },
+  {
+    "interval_utc": "20261215013000",
+    "md5": "caae8881c9d33d957802cc60b6c7a6cb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215013000.export.CSV.zip",
+    "compressed_bytes": 59673
+  },
+  {
+    "interval_utc": "20261215014500",
+    "md5": "8cf2c6454993bee47fdc235bcd70b4d9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215014500.export.CSV.zip",
+    "compressed_bytes": 59461
+  },
+  {
+    "interval_utc": "20261215020000",
+    "md5": "beda9925ee9a3cad4d98ff92e972d56a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215020000.export.CSV.zip",
+    "compressed_bytes": 60311
+  },
+  {
+    "interval_utc": "20261215021500",
+    "md5": "28a1e0cb6132c6ca3a340a8461c5a96c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215021500.export.CSV.zip",
+    "compressed_bytes": 86920
+  },
+  {
+    "interval_utc": "20261215023000",
+    "md5": "bae3fc25029712d133abf81db3d6328b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215023000.export.CSV.zip",
+    "compressed_bytes": 59104
+  },
+  {
+    "interval_utc": "20261215024500",
+    "md5": "f212285517f22e8e56853acec58cae7b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215024500.export.CSV.zip",
+    "compressed_bytes": 70072
+  },
+  {
+    "interval_utc": "20261215030000",
+    "md5": "e26f58048d9359f885f49f0b3d4465ba",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215030000.export.CSV.zip",
+    "compressed_bytes": 59610
+  },
+  {
+    "interval_utc": "20261215031500",
+    "md5": "019830030d1e0e6368602ce20d407a3d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215031500.export.CSV.zip",
+    "compressed_bytes": 72561
+  },
+  {
+    "interval_utc": "20261215033000",
+    "md5": "92a46a41235232914c1eedd339c80b13",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215033000.export.CSV.zip",
+    "compressed_bytes": 66302
+  },
+  {
+    "interval_utc": "20261215034500",
+    "md5": "bac16c437a8723f17106e47680ff0829",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215034500.export.CSV.zip",
+    "compressed_bytes": 56243
+  },
+  {
+    "interval_utc": "20261215040000",
+    "md5": "4f9d2ed507bb81fc929012ffc3ea8669",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215040000.export.CSV.zip",
+    "compressed_bytes": 54852
+  },
+  {
+    "interval_utc": "20261215041500",
+    "md5": "3c75f0752a6097c02316ddf31b3558e3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215041500.export.CSV.zip",
+    "compressed_bytes": 47349
+  },
+  {
+    "interval_utc": "20261215043000",
+    "md5": "c2511cf87abbaba6ae200c0b91d0f4c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215043000.export.CSV.zip",
+    "compressed_bytes": 52638
+  },
+  {
+    "interval_utc": "20261215044500",
+    "md5": "86e7f1317fb3f872370e28facd52f67e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215044500.export.CSV.zip",
+    "compressed_bytes": 80121
+  },
+  {
+    "interval_utc": "20261215050000",
+    "md5": "eb247850147cb4d405ac11a026ab44ec",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215050000.export.CSV.zip",
+    "compressed_bytes": 56802
+  },
+  {
+    "interval_utc": "20261215051500",
+    "md5": "474577f058d63c8e2e8b75bfae1f400e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215051500.export.CSV.zip",
+    "compressed_bytes": 63237
+  },
+  {
+    "interval_utc": "20261215053000",
+    "md5": "16d27d20c7a78963397fa16099bd8e73",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215053000.export.CSV.zip",
+    "compressed_bytes": 77801
+  },
+  {
+    "interval_utc": "20261215054500",
+    "md5": "b9a9627885686bb333f8281bbfcad08a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215054500.export.CSV.zip",
+    "compressed_bytes": 56825
+  },
+  {
+    "interval_utc": "20261215060000",
+    "md5": "80748330e7d05e815286b6a4560e3935",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215060000.export.CSV.zip",
+    "compressed_bytes": 43142
+  },
+  {
+    "interval_utc": "20261215061500",
+    "md5": "73ae93f1e33450340ea8827721b6fa4f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215061500.export.CSV.zip",
+    "compressed_bytes": 66227
+  },
+  {
+    "interval_utc": "20261215063000",
+    "md5": "15e0d41b449eeedd5da524e87d4d4537",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215063000.export.CSV.zip",
+    "compressed_bytes": 57488
+  },
+  {
+    "interval_utc": "20261215064500",
+    "md5": "0cf093b631722597cdeb51614228444b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215064500.export.CSV.zip",
+    "compressed_bytes": 56353
+  },
+  {
+    "interval_utc": "20261215070000",
+    "md5": "425a403a7e1e5af688fb2015404b11c6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215070000.export.CSV.zip",
+    "compressed_bytes": 50803
+  },
+  {
+    "interval_utc": "20261215071500",
+    "md5": "5917f0c5c07218b931cc3969e27684cc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215071500.export.CSV.zip",
+    "compressed_bytes": 56481
+  },
+  {
+    "interval_utc": "20261215073000",
+    "md5": "349e4f1a21b495e138cd812c3195a5eb",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215073000.export.CSV.zip",
+    "compressed_bytes": 51174
+  },
+  {
+    "interval_utc": "20261215074500",
+    "md5": "a54b4e1fcb6836f84e254073fe394c65",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215074500.export.CSV.zip",
+    "compressed_bytes": 68181
+  },
+  {
+    "interval_utc": "20261215080000",
+    "md5": "5acdacefc25a0cb9eac6cd1a578c8c67",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215080000.export.CSV.zip",
+    "compressed_bytes": 55477
+  },
+  {
+    "interval_utc": "20261215081500",
+    "md5": "c59e80ca8cb6f69761c485365c4873f0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215081500.export.CSV.zip",
+    "compressed_bytes": 73174
+  },
+  {
+    "interval_utc": "20261215083000",
+    "md5": "e79db070f1e5d2e2f719aeb4390bfaab",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215083000.export.CSV.zip",
+    "compressed_bytes": 51910
+  },
+  {
+    "interval_utc": "20261215084500",
+    "md5": "8b33f0b88fed1bd54361883395653723",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215084500.export.CSV.zip",
+    "compressed_bytes": 40844
+  },
+  {
+    "interval_utc": "20261215090000",
+    "md5": "cd98978d3cd91ec32e27f40c18fc5aa5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215090000.export.CSV.zip",
+    "compressed_bytes": 56417
+  },
+  {
+    "interval_utc": "20261215091500",
+    "md5": "334cdebe5611470b95f9984be8d56d2d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215091500.export.CSV.zip",
+    "compressed_bytes": 63767
+  },
+  {
+    "interval_utc": "20261215093000",
+    "md5": "009baba395049e63a3d0844d6f31559b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215093000.export.CSV.zip",
+    "compressed_bytes": 99269
+  },
+  {
+    "interval_utc": "20261215094500",
+    "md5": "54c6996f05c0af1bbf65db1bbf04b71c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215094500.export.CSV.zip",
+    "compressed_bytes": 84631
+  },
+  {
+    "interval_utc": "20261215100000",
+    "md5": "db45d009237cd51dc523f5929ee55e42",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215100000.export.CSV.zip",
+    "compressed_bytes": 72660
+  },
+  {
+    "interval_utc": "20261215101500",
+    "md5": "8bb336f2d463b7b892a63647bfd6a069",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215101500.export.CSV.zip",
+    "compressed_bytes": 70422
+  },
+  {
+    "interval_utc": "20261215103000",
+    "md5": "0dbe86cc44a9b796b32df9670b96a6e0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215103000.export.CSV.zip",
+    "compressed_bytes": 66915
+  },
+  {
+    "interval_utc": "20261215104500",
+    "md5": "4c12e82f0a2fe9135176866a4ea5413f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215104500.export.CSV.zip",
+    "compressed_bytes": 69964
+  },
+  {
+    "interval_utc": "20261215110000",
+    "md5": "e8fea50e8832d8c38090405cb8d0a164",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215110000.export.CSV.zip",
+    "compressed_bytes": 60104
+  },
+  {
+    "interval_utc": "20261215111500",
+    "md5": "36538bb6e4532c8ee5a72ddb3c74f9ac",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215111500.export.CSV.zip",
+    "compressed_bytes": 72802
+  },
+  {
+    "interval_utc": "20261215113000",
+    "md5": "77e0c56cef4f74c4d56b6aaa425e72b3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215113000.export.CSV.zip",
+    "compressed_bytes": 56562
+  },
+  {
+    "interval_utc": "20261215114500",
+    "md5": "81b3543877c294380c41712019125a13",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215114500.export.CSV.zip",
+    "compressed_bytes": 89347
+  },
+  {
+    "interval_utc": "20261215120000",
+    "md5": "53f9b3a22bdabd0a5dd4ab7d981a8c89",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215120000.export.CSV.zip",
+    "compressed_bytes": 63596
+  },
+  {
+    "interval_utc": "20261215121500",
+    "md5": "9bc66e0b770072db76dd3c06581f9b8e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215121500.export.CSV.zip",
+    "compressed_bytes": 94801
+  },
+  {
+    "interval_utc": "20261215123000",
+    "md5": "bf9659d09a7160243aa980490c766e80",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215123000.export.CSV.zip",
+    "compressed_bytes": 52883
+  },
+  {
+    "interval_utc": "20261215124500",
+    "md5": "67f53f802285caef5ecd013358377762",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215124500.export.CSV.zip",
+    "compressed_bytes": 74458
+  },
+  {
+    "interval_utc": "20261215130000",
+    "md5": "eb9414f0e6ad3f208ad8e9b23d6be348",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215130000.export.CSV.zip",
+    "compressed_bytes": 84451
+  },
+  {
+    "interval_utc": "20261215131500",
+    "md5": "5d80eb2c67a5cef55aa60c5ed0d6492a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215131500.export.CSV.zip",
+    "compressed_bytes": 83631
+  },
+  {
+    "interval_utc": "20261215133000",
+    "md5": "1446f6144dfd060f3a3c2e5a04a57e62",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215133000.export.CSV.zip",
+    "compressed_bytes": 85047
+  },
+  {
+    "interval_utc": "20261215134500",
+    "md5": "8a853bb5303d1724c21a13994d1382db",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215134500.export.CSV.zip",
+    "compressed_bytes": 68764
+  },
+  {
+    "interval_utc": "20261215140000",
+    "md5": "c270a65579eeea1a9fbca0a9475cdf89",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215140000.export.CSV.zip",
+    "compressed_bytes": 82838
+  },
+  {
+    "interval_utc": "20261215141500",
+    "md5": "b8732b06ccc837c934ae03f735a2d403",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215141500.export.CSV.zip",
+    "compressed_bytes": 93337
+  },
+  {
+    "interval_utc": "20261215143000",
+    "md5": "71daa8a49bbab3a30c696db5a6561434",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215143000.export.CSV.zip",
+    "compressed_bytes": 87323
+  },
+  {
+    "interval_utc": "20261215144500",
+    "md5": "51fdb2c65eeb65ed2ea8fbc23e15cd04",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215144500.export.CSV.zip",
+    "compressed_bytes": 105042
+  },
+  {
+    "interval_utc": "20261215150000",
+    "md5": "f20e71d9a0d0c7e4fa104e3400e84e25",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215150000.export.CSV.zip",
+    "compressed_bytes": 64603
+  },
+  {
+    "interval_utc": "20261215151500",
+    "md5": "88e0888f90b3d3d5164a89034ed8fa10",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215151500.export.CSV.zip",
+    "compressed_bytes": 93208
+  },
+  {
+    "interval_utc": "20261215153000",
+    "md5": "8e3702be90f181fda35455f4ed6439ae",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215153000.export.CSV.zip",
+    "compressed_bytes": 80922
+  },
+  {
+    "interval_utc": "20261215154500",
+    "md5": "8861bd0aba5213ef9f563d0497400271",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215154500.export.CSV.zip",
+    "compressed_bytes": 94056
+  },
+  {
+    "interval_utc": "20261215160000",
+    "md5": "4a3d217559ddf28e3b79be31a5aa052e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215160000.export.CSV.zip",
+    "compressed_bytes": 71017
+  },
+  {
+    "interval_utc": "20261215161500",
+    "md5": "874a627bc9413d5c46999553b16b9460",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215161500.export.CSV.zip",
+    "compressed_bytes": 79359
+  },
+  {
+    "interval_utc": "20261215163000",
+    "md5": "7221ce26875c8bed1ef7fc94d4275662",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215163000.export.CSV.zip",
+    "compressed_bytes": 93873
+  },
+  {
+    "interval_utc": "20261215164500",
+    "md5": "d1989d72a0198d9b52c12e56d0a27ac1",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215164500.export.CSV.zip",
+    "compressed_bytes": 106930
+  },
+  {
+    "interval_utc": "20261215170000",
+    "md5": "ca67580e649a4e9be087f56f0c3ebf72",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215170000.export.CSV.zip",
+    "compressed_bytes": 107075
+  },
+  {
+    "interval_utc": "20261215171500",
+    "md5": "63783cd8ea88344140966f416b124862",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215171500.export.CSV.zip",
+    "compressed_bytes": 77557
+  },
+  {
+    "interval_utc": "20261215173000",
+    "md5": "3d38ab65cc279686b780cb8b0bda9d29",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215173000.export.CSV.zip",
+    "compressed_bytes": 95125
+  },
+  {
+    "interval_utc": "20261215174500",
+    "md5": "90694e47b0c7aba177bac256fbed6b33",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215174500.export.CSV.zip",
+    "compressed_bytes": 94792
+  },
+  {
+    "interval_utc": "20261215180000",
+    "md5": "d34bacd2ac4923afcc58dcfd7295a629",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215180000.export.CSV.zip",
+    "compressed_bytes": 78471
+  },
+  {
+    "interval_utc": "20261215181500",
+    "md5": "0d76463637e6b90cd1c02baa110298ae",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215181500.export.CSV.zip",
+    "compressed_bytes": 94721
+  },
+  {
+    "interval_utc": "20261215183000",
+    "md5": "33e831f0387a2eeee2f6b8c49330f032",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215183000.export.CSV.zip",
+    "compressed_bytes": 123732
+  },
+  {
+    "interval_utc": "20261215184500",
+    "md5": "bbe596b775817d2af4b652c592e428f4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215184500.export.CSV.zip",
+    "compressed_bytes": 84450
+  },
+  {
+    "interval_utc": "20261215190000",
+    "md5": "53bb01b08f829779171a039c67e2d9b7",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215190000.export.CSV.zip",
+    "compressed_bytes": 88237
+  },
+  {
+    "interval_utc": "20261215191500",
+    "md5": "d4f1bdb5274fc9a2a22a08902a4133d5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215191500.export.CSV.zip",
+    "compressed_bytes": 80662
+  },
+  {
+    "interval_utc": "20261215193000",
+    "md5": "22a420d5bbbb34236c1644ab91206297",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215193000.export.CSV.zip",
+    "compressed_bytes": 90218
+  },
+  {
+    "interval_utc": "20261215194500",
+    "md5": "0b74135beaa28b6306686c6013cb8538",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215194500.export.CSV.zip",
+    "compressed_bytes": 81049
+  },
+  {
+    "interval_utc": "20261215200000",
+    "md5": "dddaeaf11ac285d68be6c989caf3d2f0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215200000.export.CSV.zip",
+    "compressed_bytes": 61059
+  },
+  {
+    "interval_utc": "20261215201500",
+    "md5": "f503878de2d6a2e84afe60cdd2084d05",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215201500.export.CSV.zip",
+    "compressed_bytes": 87220
+  },
+  {
+    "interval_utc": "20261215203000",
+    "md5": "284fabfb172f5fbfe6bab3c6cba52a52",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215203000.export.CSV.zip",
+    "compressed_bytes": 71641
+  },
+  {
+    "interval_utc": "20261215204500",
+    "md5": "71b1af92e9896b1f060e87ff1a465fa6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215204500.export.CSV.zip",
+    "compressed_bytes": 78786
+  },
+  {
+    "interval_utc": "20261215210000",
+    "md5": "70773c1df02f7d7a73d88e120929f45a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215210000.export.CSV.zip",
+    "compressed_bytes": 81521
+  },
+  {
+    "interval_utc": "20261215211500",
+    "md5": "ac0fc1eabb01ee10d98dc838e27b8445",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215211500.export.CSV.zip",
+    "compressed_bytes": 118982
+  },
+  {
+    "interval_utc": "20261215213000",
+    "md5": "9b35c4c5e77f8bcaf4ef6f6d2c036fca",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215213000.export.CSV.zip",
+    "compressed_bytes": 68517
+  },
+  {
+    "interval_utc": "20261215214500",
+    "md5": "db09ffbcae17b3652a702ebd3c8faeb4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215214500.export.CSV.zip",
+    "compressed_bytes": 81985
+  },
+  {
+    "interval_utc": "20261215220000",
+    "md5": "931e89394eb5cc7d1631dd376e5d7154",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215220000.export.CSV.zip",
+    "compressed_bytes": 52569
+  },
+  {
+    "interval_utc": "20261215221500",
+    "md5": "2ee908819d33efe06fba43c01411580a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215221500.export.CSV.zip",
+    "compressed_bytes": 68564
+  },
+  {
+    "interval_utc": "20261215223000",
+    "md5": "97dfb93899aa6724c9aebb5f722a257c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215223000.export.CSV.zip",
+    "compressed_bytes": 52322
+  },
+  {
+    "interval_utc": "20261215224500",
+    "md5": "c9f634e10cd45bd9edec5304b26a186b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215224500.export.CSV.zip",
+    "compressed_bytes": 103937
+  },
+  {
+    "interval_utc": "20261215230000",
+    "md5": "fabe267d34948cee72fbc1fba4c25c9f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215230000.export.CSV.zip",
+    "compressed_bytes": 71499
+  },
+  {
+    "interval_utc": "20261215231500",
+    "md5": "801595cb67b1ebb5211b7aeb47267393",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215231500.export.CSV.zip",
+    "compressed_bytes": 77080
+  },
+  {
+    "interval_utc": "20261215233000",
+    "md5": "a5abe6e689b1ff6f9da02c13dbe099fa",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215233000.export.CSV.zip",
+    "compressed_bytes": 60996
+  },
+  {
+    "interval_utc": "20261215234500",
+    "md5": "e054cc92cf1aa0944c3e77b63c1e5220",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261215234500.export.CSV.zip",
+    "compressed_bytes": 63646
+  },
+  {
+    "interval_utc": "20261216000000",
+    "md5": "52879f9ce830a4e4654924d5d0d7c497",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216000000.export.CSV.zip",
+    "compressed_bytes": 170582
+  },
+  {
+    "interval_utc": "20261216001500",
+    "md5": "a0385537e1dd139e20eaa4a4b7e54933",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216001500.export.CSV.zip",
+    "compressed_bytes": 101524
+  },
+  {
+    "interval_utc": "20261216003000",
+    "md5": "32a1b07ce68b87c49cb6d671bbcebd17",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216003000.export.CSV.zip",
+    "compressed_bytes": 106954
+  },
+  {
+    "interval_utc": "20261216004500",
+    "md5": "14643280628d16d29ffd4e709443e95a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216004500.export.CSV.zip",
+    "compressed_bytes": 77676
+  },
+  {
+    "interval_utc": "20261216010000",
+    "md5": "116d78627e0b36fbdde62eb3545ed8c0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216010000.export.CSV.zip",
+    "compressed_bytes": 99220
+  },
+  {
+    "interval_utc": "20261216011500",
+    "md5": "09c76d99c124dfb30a5a1ae204aaac71",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216011500.export.CSV.zip",
+    "compressed_bytes": 76118
+  },
+  {
+    "interval_utc": "20261216013000",
+    "md5": "fddcd057356ebbd7b7ee3521f1810e1d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216013000.export.CSV.zip",
+    "compressed_bytes": 101511
+  },
+  {
+    "interval_utc": "20261216014500",
+    "md5": "136d1f0c2793adde55e15f5767a19827",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216014500.export.CSV.zip",
+    "compressed_bytes": 77289
+  },
+  {
+    "interval_utc": "20261216020000",
+    "md5": "36e342ce1eed44fae8f3afe714bae13f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216020000.export.CSV.zip",
+    "compressed_bytes": 105582
+  },
+  {
+    "interval_utc": "20261216021500",
+    "md5": "17e7c269d8f98669761f56e72f6238e6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216021500.export.CSV.zip",
+    "compressed_bytes": 63297
+  },
+  {
+    "interval_utc": "20261216023000",
+    "md5": "c82cea1311c028bf108158f1f3653386",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216023000.export.CSV.zip",
+    "compressed_bytes": 71592
+  },
+  {
+    "interval_utc": "20261216024500",
+    "md5": "0cb85a5e5d33cdbbefe9534d0f4626f8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216024500.export.CSV.zip",
+    "compressed_bytes": 48117
+  },
+  {
+    "interval_utc": "20261216030000",
+    "md5": "8a12b31ebdcb98fe79ca5bdd3ff7fc30",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216030000.export.CSV.zip",
+    "compressed_bytes": 50267
+  },
+  {
+    "interval_utc": "20261216031500",
+    "md5": "90fbe8de52e9c3bdff9d2f7779558a8f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216031500.export.CSV.zip",
+    "compressed_bytes": 46926
+  },
+  {
+    "interval_utc": "20261216033000",
+    "md5": "9e38f22e1fa69c27174b21f8c316c6e3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216033000.export.CSV.zip",
+    "compressed_bytes": 64196
+  },
+  {
+    "interval_utc": "20261216034500",
+    "md5": "83e845cfde42376eb69fb3358e3c808a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216034500.export.CSV.zip",
+    "compressed_bytes": 54275
+  },
+  {
+    "interval_utc": "20261216040000",
+    "md5": "070a8759b1a49631d8d22a3fad7f9c3f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216040000.export.CSV.zip",
+    "compressed_bytes": 60878
+  },
+  {
+    "interval_utc": "20261216041500",
+    "md5": "8545e7b9eae52c43ebba6e9617c72854",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216041500.export.CSV.zip",
+    "compressed_bytes": 64376
+  },
+  {
+    "interval_utc": "20261216043000",
+    "md5": "6e5ad6a1b2f374e0f4e550e91b4d7fed",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216043000.export.CSV.zip",
+    "compressed_bytes": 46887
+  },
+  {
+    "interval_utc": "20261216044500",
+    "md5": "a6bf4ec41b764e144b46a8de82ff51c8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216044500.export.CSV.zip",
+    "compressed_bytes": 53636
+  },
+  {
+    "interval_utc": "20261216050000",
+    "md5": "d7da9c07602f6bf3f5913bed243418fe",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216050000.export.CSV.zip",
+    "compressed_bytes": 70850
+  },
+  {
+    "interval_utc": "20261216051500",
+    "md5": "635f920dd218185f76e21365d21ada99",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216051500.export.CSV.zip",
+    "compressed_bytes": 49829
+  },
+  {
+    "interval_utc": "20261216053000",
+    "md5": "7a9229bf03766a174f044bfddf1175e3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216053000.export.CSV.zip",
+    "compressed_bytes": 52862
+  },
+  {
+    "interval_utc": "20261216054500",
+    "md5": "952c3e9d566dfebc6e6faac78af54d63",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216054500.export.CSV.zip",
+    "compressed_bytes": 43383
+  },
+  {
+    "interval_utc": "20261216060000",
+    "md5": "ddf155cd10f212b10468197fb14568f6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216060000.export.CSV.zip",
+    "compressed_bytes": 65026
+  },
+  {
+    "interval_utc": "20261216061500",
+    "md5": "0e0aa9e839d3de4df217b650094dcd7e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216061500.export.CSV.zip",
+    "compressed_bytes": 65638
+  },
+  {
+    "interval_utc": "20261216063000",
+    "md5": "4e97517ceee3ab9a3d2f3981bb864f1b",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216063000.export.CSV.zip",
+    "compressed_bytes": 68659
+  },
+  {
+    "interval_utc": "20261216064500",
+    "md5": "0c05c5e7628d9f0482e5363633654ff8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216064500.export.CSV.zip",
+    "compressed_bytes": 82237
+  },
+  {
+    "interval_utc": "20261216070000",
+    "md5": "a3e9533ce59463130af14716f08e8f4f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216070000.export.CSV.zip",
+    "compressed_bytes": 52659
+  },
+  {
+    "interval_utc": "20261216071500",
+    "md5": "76b2bf7f2d89385bc550a18e4f80adbf",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216071500.export.CSV.zip",
+    "compressed_bytes": 74859
+  },
+  {
+    "interval_utc": "20261216073000",
+    "md5": "e135332571e5860a15944e7ea1d4fca3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216073000.export.CSV.zip",
+    "compressed_bytes": 50147
+  },
+  {
+    "interval_utc": "20261216074500",
+    "md5": "f8da5a191e405317bb91918bd0d35728",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216074500.export.CSV.zip",
+    "compressed_bytes": 66039
+  },
+  {
+    "interval_utc": "20261216080000",
+    "md5": "3e7c105e9086bc2b506ad089e85a10b5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216080000.export.CSV.zip",
+    "compressed_bytes": 60446
+  },
+  {
+    "interval_utc": "20261216081500",
+    "md5": "671a289203c90b9d2dbe2f408fe5f658",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216081500.export.CSV.zip",
+    "compressed_bytes": 59730
+  },
+  {
+    "interval_utc": "20261216083000",
+    "md5": "addcf5bcb923e662a678220270e85912",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216083000.export.CSV.zip",
+    "compressed_bytes": 57023
+  },
+  {
+    "interval_utc": "20261216084500",
+    "md5": "7587cde29f1abf41629c756a38b40f80",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216084500.export.CSV.zip",
+    "compressed_bytes": 61825
+  },
+  {
+    "interval_utc": "20261216090000",
+    "md5": "e6ea4f4ace2efdd8c61507d6c1e3c57e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216090000.export.CSV.zip",
+    "compressed_bytes": 64611
+  },
+  {
+    "interval_utc": "20261216091500",
+    "md5": "d2cf69cd892c7f2e6cc7a8dd5b21c9d8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216091500.export.CSV.zip",
+    "compressed_bytes": 72136
+  },
+  {
+    "interval_utc": "20261216093000",
+    "md5": "127a3593eeba0cf5a1eb90ecfcfd5ccd",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216093000.export.CSV.zip",
+    "compressed_bytes": 57372
+  },
+  {
+    "interval_utc": "20261216094500",
+    "md5": "ee2f9689386241161f5798a3f2600265",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216094500.export.CSV.zip",
+    "compressed_bytes": 64061
+  },
+  {
+    "interval_utc": "20261216100000",
+    "md5": "9ac8cfd2f00900636d88b3dc039547c5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216100000.export.CSV.zip",
+    "compressed_bytes": 76251
+  },
+  {
+    "interval_utc": "20261216101500",
+    "md5": "80595211d7bb93fd8dc6137853be00dc",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216101500.export.CSV.zip",
+    "compressed_bytes": 77877
+  },
+  {
+    "interval_utc": "20261216103000",
+    "md5": "fb821b097b919f5fbf86c26d58f869ee",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216103000.export.CSV.zip",
+    "compressed_bytes": 69569
+  },
+  {
+    "interval_utc": "20261216104500",
+    "md5": "c4d899b486bd171c92efd6c2f399e25c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216104500.export.CSV.zip",
+    "compressed_bytes": 71781
+  },
+  {
+    "interval_utc": "20261216110000",
+    "md5": "f7d9e4155cd977808d586fffd3e7d9a4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216110000.export.CSV.zip",
+    "compressed_bytes": 59082
+  },
+  {
+    "interval_utc": "20261216111500",
+    "md5": "db1579c89b5c25e12dfcf6727c7a80b6",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216111500.export.CSV.zip",
+    "compressed_bytes": 75028
+  },
+  {
+    "interval_utc": "20261216113000",
+    "md5": "7422e6a08ceb6561b7a6dcf9a530b94a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216113000.export.CSV.zip",
+    "compressed_bytes": 64243
+  },
+  {
+    "interval_utc": "20261216114500",
+    "md5": "e54204fc271482c9feeb4c5b24b92d4d",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216114500.export.CSV.zip",
+    "compressed_bytes": 79980
+  },
+  {
+    "interval_utc": "20261216120000",
+    "md5": "ec64b579851fb6d743598a7d5a8e89a3",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216120000.export.CSV.zip",
+    "compressed_bytes": 77780
+  },
+  {
+    "interval_utc": "20261216121500",
+    "md5": "56ab26e3d5b25e5c1234235a6e13941c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216121500.export.CSV.zip",
+    "compressed_bytes": 85604
+  },
+  {
+    "interval_utc": "20261216123000",
+    "md5": "b8fc9056bd22ad49c57b1fae12a1d22f",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216123000.export.CSV.zip",
+    "compressed_bytes": 85989
+  },
+  {
+    "interval_utc": "20261216124500",
+    "md5": "745179ed86c7e51e5d2a8c606da51e4a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216124500.export.CSV.zip",
+    "compressed_bytes": 56594
+  },
+  {
+    "interval_utc": "20261216130000",
+    "md5": "2d2e59e0d155d2814e51faecf266e336",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216130000.export.CSV.zip",
+    "compressed_bytes": 111355
+  },
+  {
+    "interval_utc": "20261216131500",
+    "md5": "319becafb73d4758aae5b083fab93ee4",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216131500.export.CSV.zip",
+    "compressed_bytes": 76364
+  },
+  {
+    "interval_utc": "20261216133000",
+    "md5": "6a131c343f9193d94f36c02fc431b385",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216133000.export.CSV.zip",
+    "compressed_bytes": 90670
+  },
+  {
+    "interval_utc": "20261216134500",
+    "md5": "85ae1104a2918e4cf7af3c267423db99",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216134500.export.CSV.zip",
+    "compressed_bytes": 65406
+  },
+  {
+    "interval_utc": "20261216140000",
+    "md5": "dd6ee7c9aeb1d73696b1f3b69ce28842",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216140000.export.CSV.zip",
+    "compressed_bytes": 93249
+  },
+  {
+    "interval_utc": "20261216141500",
+    "md5": "108c265df0b6ebb488d4ef7ee027d996",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216141500.export.CSV.zip",
+    "compressed_bytes": 90853
+  },
+  {
+    "interval_utc": "20261216143000",
+    "md5": "8ad6c345e97dfc06ef18bd329cb5c9b2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216143000.export.CSV.zip",
+    "compressed_bytes": 71601
+  },
+  {
+    "interval_utc": "20261216144500",
+    "md5": "6e66a8528a4bc8b718f3176593bc4b0a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216144500.export.CSV.zip",
+    "compressed_bytes": 106232
+  },
+  {
+    "interval_utc": "20261216150000",
+    "md5": "5fd0873e29d9b3dc9c49fa832d376bd8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216150000.export.CSV.zip",
+    "compressed_bytes": 78280
+  },
+  {
+    "interval_utc": "20261216151500",
+    "md5": "c2564980aec333581a5dc074e5b960b8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216151500.export.CSV.zip",
+    "compressed_bytes": 69438
+  },
+  {
+    "interval_utc": "20261216153000",
+    "md5": "29af353b0c26dca0f89f2b168be5a4f2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216153000.export.CSV.zip",
+    "compressed_bytes": 75602
+  },
+  {
+    "interval_utc": "20261216154500",
+    "md5": "413e9daaa53569fd8d5b31be4ad348d5",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216154500.export.CSV.zip",
+    "compressed_bytes": 91526
+  },
+  {
+    "interval_utc": "20261216160000",
+    "md5": "e73859a858347a2f88d7458efe7e38e2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216160000.export.CSV.zip",
+    "compressed_bytes": 128341
+  },
+  {
+    "interval_utc": "20261216161500",
+    "md5": "2c008162dbcc33cc32c0b723dc9b6115",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216161500.export.CSV.zip",
+    "compressed_bytes": 77370
+  },
+  {
+    "interval_utc": "20261216163000",
+    "md5": "3515b7cb855d598cc54948b1d4cf34ee",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216163000.export.CSV.zip",
+    "compressed_bytes": 62894
+  },
+  {
+    "interval_utc": "20261216164500",
+    "md5": "03ac705ce0ce838f0b48b8162289a91e",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216164500.export.CSV.zip",
+    "compressed_bytes": 113736
+  },
+  {
+    "interval_utc": "20261216170000",
+    "md5": "3534d772410ab2cb0f5c5bcb595a8b2c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216170000.export.CSV.zip",
+    "compressed_bytes": 98885
+  },
+  {
+    "interval_utc": "20261216171500",
+    "md5": "3ea8c721c6627a9865334daebcb1ac7c",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216171500.export.CSV.zip",
+    "compressed_bytes": 78483
+  },
+  {
+    "interval_utc": "20261216173000",
+    "md5": "1a47e282c9f7a474fdc2f7cdccc5e5ca",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216173000.export.CSV.zip",
+    "compressed_bytes": 116152
+  },
+  {
+    "interval_utc": "20261216174500",
+    "md5": "500e50256dedde220149f6588c5bfae2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216174500.export.CSV.zip",
+    "compressed_bytes": 89343
+  },
+  {
+    "interval_utc": "20261216180000",
+    "md5": "8d83d992efce02797c797a6647b11133",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216180000.export.CSV.zip",
+    "compressed_bytes": 113396
+  },
+  {
+    "interval_utc": "20261216181500",
+    "md5": "61b2cc8c658383da6ac492553203a6be",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216181500.export.CSV.zip",
+    "compressed_bytes": 93969
+  },
+  {
+    "interval_utc": "20261216183000",
+    "md5": "2ba1db0a73108bcdc0865816879b49f8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216183000.export.CSV.zip",
+    "compressed_bytes": 81752
+  },
+  {
+    "interval_utc": "20261216184500",
+    "md5": "fc902f454275963abe777c92961252d0",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216184500.export.CSV.zip",
+    "compressed_bytes": 82772
+  },
+  {
+    "interval_utc": "20261216190000",
+    "md5": "4d40db8deef5b43cd9da264c2028a487",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216190000.export.CSV.zip",
+    "compressed_bytes": 88324
+  },
+  {
+    "interval_utc": "20261216191500",
+    "md5": "6047d5fd37c649c9e35893292ff51031",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216191500.export.CSV.zip",
+    "compressed_bytes": 98471
+  },
+  {
+    "interval_utc": "20261216193000",
+    "md5": "feb08018ef1bc4eb2446704574e6bcaa",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216193000.export.CSV.zip",
+    "compressed_bytes": 95239
+  },
+  {
+    "interval_utc": "20261216194500",
+    "md5": "0b03894de125abf12fd8090672671e9a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216194500.export.CSV.zip",
+    "compressed_bytes": 76815
+  },
+  {
+    "interval_utc": "20261216200000",
+    "md5": "6250298561358ecd9ca695dc9d979253",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216200000.export.CSV.zip",
+    "compressed_bytes": 78336
+  },
+  {
+    "interval_utc": "20261216201500",
+    "md5": "34eeb11371abb2133e27d89d8019bac9",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216201500.export.CSV.zip",
+    "compressed_bytes": 82134
+  },
+  {
+    "interval_utc": "20261216203000",
+    "md5": "88a3634f81555649e5417f62977c03e8",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216203000.export.CSV.zip",
+    "compressed_bytes": 533
+  },
+  {
+    "interval_utc": "20261216204500",
+    "md5": "4fc08ae764b79e7a4ad901ca8dfa0b1a",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216204500.export.CSV.zip",
+    "compressed_bytes": 75682
+  },
+  {
+    "interval_utc": "20261216210000",
+    "md5": "6f31249f60a69903643d8fb9b06e96b2",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216210000.export.CSV.zip",
+    "compressed_bytes": 96839
+  },
+  {
+    "interval_utc": "20261216211500",
+    "md5": "2bbc9680ce0d52bf30e3a5c405dd9c77",
+    "url": "https://data.gdeltproject.org/gdeltv2/20261216211500.export.CSV.zip",
+    "compressed_bytes": 63801
+  }
+]

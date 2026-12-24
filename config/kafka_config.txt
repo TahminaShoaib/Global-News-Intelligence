@@ -1,0 +1,1 @@
+D:\Kafka\kafka_2.13-4.1.2\config\gdelt-server.properties

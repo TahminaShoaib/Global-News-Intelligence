@@ -1,0 +1,55 @@
+# Big Data processing
+pyspark==4.0.4
+
+# Data acquisition
+requests
+httpx
+
+# Kafka streaming
+confluent-kafka
+
+# Data processing
+numpy
+pandas
+pyarrow
+fastparquet
+
+# Statistics and machine learning
+scipy
+statsmodels
+scikit-learn
+joblib
+
+# Data visualization
+matplotlib
+seaborn
+plotly
+
+# Geographical analytics
+pycountry
+
+# Dashboard development
+streamlit
+
+# Notebook environment
+jupyterlab
+ipykernel
+
+# Workflow scheduling
+schedule
+
+# Configuration management
+python-dotenv
+pyyaml
+
+# Monitoring and logging
+psutil
+loguru
+
+# Testing and utilities
+pytest
+tqdm
+
+duckdb==2.0.1
+
+reportlab==5.1.3

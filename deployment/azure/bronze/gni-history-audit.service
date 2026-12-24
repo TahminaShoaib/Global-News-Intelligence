@@ -1,0 +1,11 @@
+[Unit]
+Description=Validate and repair frozen GDELT Bronze archives
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/gni
+User=gni
+Nice=15
+ExecStart=/srv/gni/.venv/bin/python src/ingestion/audit_historical_bronze.py
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/srv/gni/data/bronze/events/historical /srv/gni/checkpoints/gdelt_events
