@@ -34,3 +34,6 @@ config/jupyter/
 # Slide build files and duplicate video
 /presentation/course-build/
 /presentation/Class-demo.mp4
+
+# Final project presentation: share
+!/presentation/GNI_Project_Presentation.pdf
